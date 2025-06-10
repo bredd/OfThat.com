@@ -151,6 +151,7 @@ body {
     background-color: black;
     color: white;
     display: flex;
+    flex-wrap: wrap;
 }
 
 // === Header ================================================================
@@ -201,11 +202,21 @@ div.siteblock {
 
 // === Main ==================================================================
 main {
-    max-width: 40em;
+    height: 100vh;
+    max-width: 60em;
+    min-width: 25em;
     flex-grow: 1;
+    margin: 0 auto;
+    padding: 0 0.5em;
+    overflow: auto;
+    background-color: transparent;
+}
+
+article {
+    min-height: 25rem;
+    margin: 1rem 0;
     background-color: white;
     color: black;
-    margin: 1rem auto;
     padding: 0.75rem;
     border: 2px solid black;
     border-radius: 0.75em;

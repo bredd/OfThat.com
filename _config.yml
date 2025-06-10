@@ -9,6 +9,22 @@ highlighter: ruby
 # Permalinks
 permalink:        /:year/:month/:title:output_ext
 
+exclude:
+  - _site/
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile/
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - CNAME
+  - docker-compose.yml
+  - LICENSE.md
+
 # Setup
 title:            OfThat
 tagline:          'Brandt Redd on Education, Technology, Cybersecurity, and Trust'
