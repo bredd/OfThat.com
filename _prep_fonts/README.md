@@ -15,7 +15,13 @@ Google takes care of the rest. Determining, based on the browser, how the .css s
 
 The downside of this is that it discloses to Google who is browsing to your site. It violates my privacy principles. Because Roboto-Flex is under open license, I could just download the subsets that Google uses and set them up myself. However, the number of subsets they have and browser compatibility issues makes that inconvenient. (See [https://24ways.org/2011/creating-custom-font-stacks-with-unicode-range](https://24ways.org/2011/creating-custom-font-stacks-with-unicode-range)).
 
-So, the best option is to build my own subset of Roboto-Flex. After trying and failing with several online tools I learned that the fontTools library for Python does everything I need and quite conveniently. Thus, the following script.
+So, the best option is to build my own subset of Roboto-Flex. After trying and failing with several online tools I learned that the fontTools library for Python does everything I need and quite conveniently. Thus, `reduce_Roboto.py` script in this folder.
+
+The resulting font is `RobotoFlex-Subset.woff2` which is still a roughly 370K download. I could make it smaller by removing the Latin-1 charset that supports Western European languages (since I'm writing in English) but 370K is tolerable especially when you consider that, as a variable font, I'm able to derive the whole font family from one download; Regular, Bold, Light, Italic, etc.
+
+## Italics
+
+Italics can be synthesized from Roboto Flex but they use the standard form. So, instead, I use 
 
 ## Installation
 
@@ -33,6 +39,10 @@ This folder contains the following Python scripts:
 
 * enum_Roboto.py: Enumerates the contents of the RobotoFlex.ttf font
 * reduce_Roboto.py: Extracts a subset of RobotoFlex and saves it in compressed form to RobotoFlex-Subset.woff2
+
+## Using the font
+
+As a variable font, we can generate an entire family from just one download. But doing so still requires multiple @font-face declarations. Much of the following comes from [this article](https://fonts.google.com/knowledge/using_type/loading_variable_fonts_on_the_web) and from having Google fonts generate templates using a URL like this [](), and from here [https://fonts.google.com/selection/embed](https://fonts.google.com/selection/embed) and here [https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_fonts/Variable_fonts_guide](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_fonts/Variable_fonts_guide)
 
 ## What's in Roboto
 
