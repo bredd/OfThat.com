@@ -1,5 +1,5 @@
 ---
-comment: "Blank front matter so that scss is processed."
+$comment: "Blank front matter so that scss is processed.";
 ---
 // === Brandt's Art Nouveau Color Palette ====================================
 $an-green-lt: #A8D8B9;
@@ -15,71 +15,19 @@ $an-blue-lt: #A4C8E1;
 $an-blue: #3a627c;
 $an-blue-dk: #1a3344;
 $an-purple: #7B2D72;
-$an-purple: violet;
+$an-purple-lt: violet;
 $an-plum:#4B3D6D;
 $an-dark: #3A2A2A;
 
 // === Color Assignments =====================================================
 :root {
-    --clr_link_hover_bg: $an-grey;
+    --clr_link_hover_bg: #{$an-grey};
+    --clr_headings: #{$an-purple};
+    --font_headings: 'amarante', serif;
 }
 
 // === Import Fonts ==========================================================
-@font-face {
-    font-family: 'Chivo';
-    font-style: normal;
-    font-weight: 900;
-    src: local('Chivo Black'), local('Chivo-Black'), url(https://fonts.gstatic.com/s/chivo/v9/va9F4kzIxd1KFrjrZvZ4sK0.woff2) format('woff2');
-}
-
-@font-face {
-    font-family: 'Open Sans';
-    font-style: italic;
-    font-weight: 300;
-    src: local('Open Sans Light Italic'), local('OpenSans-LightItalic'), url(https://fonts.gstatic.com/s/opensans/v15/memnYaGs126MiZpBA-UFUKWyV9hrIqM.woff2) format('woff2');
-}
-
-@font-face {
-    font-family: 'Open Sans';
-    font-style: italic;
-    font-weight: 400;
-    src: local('Open Sans Italic'), local('OpenSans-Italic'), url(https://fonts.gstatic.com/s/opensans/v15/mem6YaGs126MiZpBA-UFUK0Zdc0.woff2) format('woff2');
-}
-
-@font-face {
-    font-family: 'Open Sans';
-    font-style: italic;
-    font-weight: 700;
-    src: local('Open Sans Bold Italic'), local('OpenSans-BoldItalic'), url(https://fonts.gstatic.com/s/opensans/v15/memnYaGs126MiZpBA-UFUKWiUNhrIqM.woff2) format('woff2');
-}
-
-@font-face {
-    font-family: 'Open Sans';
-    font-style: normal;
-    font-weight: 300;
-    src: local('Open Sans Light'), local('OpenSans-Light'), url(https://fonts.gstatic.com/s/opensans/v15/mem5YaGs126MiZpBA-UN_r8OUuhp.woff2) format('woff2');
-}
-
-@font-face {
-    font-family: 'Open Sans';
-    font-style: normal;
-    font-weight: 400;
-    src: local('Open Sans Regular'), local('OpenSans-Regular'), url(https://fonts.gstatic.com/s/opensans/v15/mem8YaGs126MiZpBA-UFVZ0b.woff2) format('woff2');
-}
-
-@font-face {
-    font-family: 'Open Sans';
-    font-style: normal;
-    font-weight: 700;
-    src: local('Open Sans Bold'), local('OpenSans-Bold'), url(https://fonts.gstatic.com/s/opensans/v15/mem5YaGs126MiZpBA-UN7rgOUuhp.woff2) format('woff2');
-}
-
-@font-face {
-    font-family: 'Open Sans';
-    font-style: normal;
-    font-weight: 800;
-    src: local('Open Sans ExtraBold'), local('OpenSans-ExtraBold'), url(https://fonts.gstatic.com/s/opensans/v15/mem5YaGs126MiZpBA-UN8rsOUuhp.woff2) format('woff2');
-}
+@import "fonts.scss";
 
 // === CSS Reset =============================================================
 // based on https://www.joshwcomeau.com/css/custom-css-reset/
@@ -148,39 +96,64 @@ h1, h2, h3, h4, h5, h6 {
 
 // === Primary Layout ========================================================
 body {
-    background-color: black;
+    background-image: url("data:image/svg+xml,<svg id='patternId' width='100%' height='100%' xmlns='http://www.w3.org/2000/svg'><defs><pattern id='a' patternUnits='userSpaceOnUse' width='35.783' height='83.523' patternTransform='scale(2) rotate(0)'><rect x='0' y='0' width='100%' height='100%' fill='%23143023ff'/><path d='m14.13 80.123 3.694-8.621-3.694-8.621-3.694 8.62zM7.597 78.13l6.533 15.25 6.533-15.25-2.84-6.628-3.693 8.621-3.694-8.621zm0 0-2.84 6.628 9.373 21.878 9.372-21.878-2.84-6.628-6.532 15.25zm24.425-39.768 3.693-8.622-3.693-8.62-3.694 8.62zm-6.534-1.993 6.534 15.249 6.532-15.25-2.839-6.628-3.693 8.622-3.694-8.622zm0 0-2.84 6.628 9.374 21.877 9.372-21.877-2.84-6.628-6.532 15.249zM19.81 49.625 32.022 78.13l12.212-28.505-2.84-6.628-9.372 21.877-9.373-21.877zm0 0-2.84 6.628 15.053 35.133 15.051-35.133-2.839-6.628L32.022 78.13zM14.13 62.88l17.892 41.761 17.89-41.761-2.839-6.628-15.051 35.133L16.97 56.253zM-.067 29.74l-3.694-8.622-3.694 8.621 3.694 8.622zm-7.388 0-2.84 6.628 6.534 15.249 6.533-15.25-2.84-6.628-3.693 8.622zm3.694 21.877-6.533-15.25-2.84 6.629 9.373 21.877L5.61 42.997l-2.84-6.628zm-9.373-8.621-2.84 6.628L-3.76 78.13 8.45 49.625l-2.84-6.628-9.372 21.877zm9.373 35.133-12.213-28.505-2.84 6.628L-3.76 91.386 11.29 56.253l-2.839-6.628zm-15.052-21.877-2.84 6.628 17.892 41.761L14.13 62.881l-2.84-6.628L-3.76 91.386zm38.622-90.151-2.84 6.628L32.023 7.863 47.073-27.27l-2.839-6.628L32.022-5.392zM14.13-20.642l17.892 41.761 17.89-41.761-2.839-6.628L32.022 7.863 16.97-27.27zM-3.761-5.392l-12.213-28.506-2.84 6.628L-3.76 7.863 11.29-27.27l-2.839-6.628zM-18.813-27.27l-2.84 6.628L-3.76 21.119 14.13-20.642l-2.84-6.628L-3.76 7.863zm29.25 15.249-2.84 6.628 6.533 15.25 6.533-15.25-2.84-6.628L14.13-3.4zM14.13 9.856 7.597-5.393l-2.84 6.628 9.373 21.878 9.372-21.878-2.84-6.628zm-9.373-8.62-2.84 6.627L14.13 36.37 26.342 7.863l-2.84-6.628-9.372 21.878zm9.373 35.133L1.918 7.863l-2.84 6.629L14.13 49.625l15.052-35.133-2.84-6.629zM-.922 14.492l-2.84 6.627L14.13 62.881l17.891-41.762-2.84-6.627L14.13 49.625zM40.54 1.235 37.7 7.863 49.914 36.37 62.126 7.863l-2.84-6.628-9.373 21.878zm9.373 35.134L37.701 7.863l-2.84 6.629 15.052 35.133 15.052-35.133-2.84-6.629zM34.861 14.492l-2.84 6.627 17.892 41.762 17.891-41.762-2.84-6.627-15.05 35.133z'  stroke-linecap='square' stroke-width='1' stroke='%233e2f0aff' fill='none'/></pattern></defs><rect width='800%' height='800%' transform='translate(0,0)' fill='url(%23a)'/></svg>");
+    //background-attachment: fixed;
+    background-repeat: repeat;
     color: white;
     display: flex;
-    flex-wrap: wrap;
+    padding: 1rem;
 }
 
-// === Header ================================================================
 header {
     flex-grow: 0;
-    background-color: brown;
+    background-color: $an-green-lt;
     color: black;
-    margin: 1rem;
     padding: 0.75rem;
     border: 2px solid black;
     border-radius: 0.75em;
-    box-shadow: 0 0 0 2px brown;
+    box-shadow: 0 0 0 2px $an-green-lt;
+}
+
+main {
+    height: 100%;
+    max-width: 60em;
+    min-width: 25em;
+    flex-grow: 1;
+    margin: 0 auto;
+    padding: 0 0.5em;
+    overflow: auto;
+    background-color: transparent;
+}
+
+article {
+    min-height: 25rem;
+    margin: 2px 0 1rem 0;
+    background-color: white;
+    color: black;
+    padding: 0.75rem;
+    border: 2px solid black;
+    border-radius: 0.75em;
+    box-shadow: 0 0 0 2px white;
 }
 
 // siteblock frames up the title and subtitle
 div.siteblock {
     // Site title or logo
     h1 {
-        font-family: Chivo, Verdana, Helvetica, Arial, sans-serif;
+        font-family: "Amarante", serif;
+        font-weight: 400;
+        font-style: normal;
         font-size: 1.8em;
         margin-top: 0;
         margin-bottom: 0.75em;
         line-height: 1;
+        text-align: left;
     }
     // Site subtitle or slogan 
     h2 {
-        font-family: Verdana, Helvetica, Arial, sans-serif;
-        font-size: 1em;
+        font-family: "Amarante", serif;
         font-weight: 400;
+        font-size: 1em;
         color: white;
         font-style: normal;
         font-variant: normal;
@@ -200,27 +173,89 @@ div.siteblock {
     }
 }
 
-// === Main ==================================================================
-main {
-    height: 100vh;
-    max-width: 60em;
-    min-width: 25em;
-    flex-grow: 1;
-    margin: 0 auto;
-    padding: 0 0.5em;
-    overflow: auto;
-    background-color: transparent;
+@media screen and (max-width: 50rem) {
+    body {
+        flex-direction: column;
+        padding: 0 0.5rem;
+    }
+
+    header {
+        width: 100%;
+        margin: 0.5rem 0 1rem 0;
+    }
+
+    main {
+        display: contents;
+    }
 }
 
-article {
-    min-height: 25rem;
-    margin: 1rem 0;
-    background-color: white;
+@media print {
+    body {
+        background-color: white;
+        flex-direction: column;
+        padding: 0 0.5em;
+    }
+
+    header {
+        width: 100%;
+    }
+
+    main {
+        display: contents;
+    }
+}
+
+// ===========================================================================
+// Headings 
+h1 {
+    font-size: 2.0em;
+    font-weight: normal;
+    color: var(--clr_headings);
+    font-family: var(--font_headings);
+    margin-top: 0.5em;
+    margin-bottom: 0.2em;
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.5em;
+    font-weight: normal;
+    color: var(--clr_headings);
+    font-family: var(--font_headings);
+    margin-top: 0.5em;
+    margin-bottom: 0.2em;
+}
+
+h3 {
+    font-size: 1.2em;
+    font-weight: normal;
+    color: var(--clr_headings);
+    font-family: var(--font_headings);
+    margin-top: 0.2em;
+}
+
+h4 {
+    font-size: 1.2em;
+    font-weight: normal;
+    font-style: italic;
     color: black;
-    padding: 0.75rem;
-    border: 2px solid black;
-    border-radius: 0.75em;
-    box-shadow: 0 0 0 2px white;
+    margin-top: 0.2em;
+}
+
+h5 {
+    font-size: 1.1em;
+    font-weight: bold;
+    text-decoration: underline;
+    color: black;
+    margin-top: 0.2em;
+}
+
+h6 {
+    font-size: 1.1em;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+    margin-top: 0.2em;
 }
 
 
