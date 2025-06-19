@@ -20,15 +20,21 @@ $an-purple-lt: violet;
 $an-plum:#4B3D6D;
 $an-dark: #3A2A2A;
 
-// === Color Assignments =====================================================
-:root {
-    --clr_link_hover_bg: #{$an-grey};
-    --clr_headings: #{$an-purple};
-    --font_headings: 'amarante', serif;
-}
-
 // === Import Fonts ==========================================================
 @import "fonts.scss";
+
+// === Color Assignments =====================================================
+$clr-link: darken($an-blue, 10%);
+$clr-link-hover-bg: lighten($an-blue, 50%);
+$clr_code_bg: $an-blue-lt;
+$clr_code_border: $an-gold-dk;
+$clr_table_border: $an-green-dk;
+
+// === Font Assignments ======================================================
+@mixin font-headings {
+    @include amarante;
+    color: $an-purple;
+}
 
 // === CSS Reset =============================================================
 // based on https://www.joshwcomeau.com/css/custom-css-reset/
@@ -93,8 +99,6 @@ h1, h2, h3, h4, h5, h6 {
 //  isolation: isolate;
 //}
 
-// === Narrative Text ========================================================
-
 // === Primary Layout ========================================================
 body {
     // Default text appearance
@@ -114,7 +118,7 @@ header {
     background-color: $an-green-lt;
     color: black;
     padding: 0.75rem;
-    border: 2px solid black;
+    border: 2px solid $an-purple;
     border-radius: 0.75em;
     box-shadow: 0 0 0 2px $an-green-lt;
 }
@@ -136,7 +140,7 @@ article {
     background-color: white;
     color: black;
     padding: 0.75rem;
-    border: 2px solid black;
+    border: 2px solid $an-purple;
     border-radius: 0.75em;
     box-shadow: 0 0 0 2px white;
 }
@@ -213,255 +217,44 @@ div.siteblock {
 // ===========================================================================
 // Headings 
 h1 {
-    font-size: 2.0em;
-    font-weight: normal;
-    color: var(--clr_headings);
-    font-family: var(--font_headings);
-    margin-top: 0.5em;
+    @include font-headings;
+    font-size: 1.8em;
     margin-bottom: 0.2em;
     text-align: center;
 }
 
 h2 {
-    font-size: 1.5em;
-    font-weight: normal;
-    color: var(--clr_headings);
-    font-family: var(--font_headings);
+    @include font-headings;
+    text-decoration: underline;
+    font-size: 1.2em;
     margin-top: 0.5em;
     margin-bottom: 0.2em;
 }
 
 h3 {
+    @include font-headings;
     font-size: 1.2em;
-    font-weight: normal;
-    color: var(--clr_headings);
-    font-family: var(--font_headings);
     margin-top: 0.2em;
 }
 
 h4 {
+    @include font-headings;
     font-size: 1.2em;
-    font-weight: normal;
-    font-style: italic;
-    color: black;
     margin-top: 0.2em;
+    font-style: italic;
 }
 
 h5 {
-    font-size: 1.1em;
+    
+    font-size: 1em;
     font-weight: bold;
     text-decoration: underline;
-    color: black;
     margin-top: 0.2em;
 }
 
 h6 {
-    font-size: 1.1em;
+    font-size: 1em;
     font-weight: bold;
-    text-decoration: none;
-    color: black;
-    margin-top: 0.2em;
-}
-
-em, i {
-    @include playfairItalic;
-}
-
-strong, b {
-    font-weight: bold;
-}
-
-// @@@ Not yet Included @@@
-
-/*
-
-
-// Main frame for pages - should sit just inside body
-#frame {
-    max-width: 75em;
-    margin: 0 auto;
-}
-
-// Manage floating layout
-.clearfix::after {
-    content: "";
-    clear: both;
-    display: table;
-}
-
-// ==== Header including site title and main menu ==== 
-
-// ==== Main Menu ==== 
-
-// nav frames up the main menu 
-nav {
-    float: right;
-    font-size: 1.2em;
-    margin: 0.5em;
-}
-
-nav ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-nav li {
-    color: white;
-}
-
-nav li a {
-    color: inherit;
-    text-decoration: inherit;
-}
-
-nav li a:hover {
-    background-color: var(--clr_link_hover_bg);
-    color: inherit;
-    text-decoration: inherit;
-}
-
-nav li a:visited {
-    color: inherit;
-    text-decoration: inherit;
-}
-
-// ==== Footer ==== 
-footer {
-    margin:0;
-    padding: 0.5em;
-    background-color: white;
-}
-
-footer::after {
-    // Keep float items from overflowing the block 
-    content: "";
-    clear: both;
-    display: table;
-}
-
-// ==== Main Section - where articles appear ==== 
-main {
-    background-color: white;
-    padding: 0 0.5em;
-}
-
-// ==== General text formatting ==== 
-
-// Core document/content. Comes after the header and before the footer. 
-article {
-    // This particular stylesheet doesn't modify anything in the article space. Placeholder only. 
-    // Other styles may have a background within which the article sits. 
-}
-
-p {
-    margin-bottom: 1em;
-}
-
-ul {
-    list-style: disc;
-    margin-left: 3em;
-    margin-bottom: 0.5em;
-}
-
-ol {
-    list-style: decimal;
-    margin-left: 3em;
-    margin-bottom: 0.5em;
-}
-
-ul li, ol li {
-	margin-bottom: 0.5em;
-}
-
-blockquote {
-    quotes: none;
-    margin-left: 5em;
-    margin-bottom: 1em;
-}
-
-q {
-    quotes: '“' '”'
-}
-
-// Links 
-a {
-    text-decoration: underline;
-    color: var(--clr_link);
-}
-
-a:hover {
-    background-color: var(--clr_link_hover_bg);
-}
-
-a:visited, .linkvisited {
-    color: var(--clr_link_visited);
-}
-
-// Page or document Title 
-.title {
-    text-align: center;
-    font-size: 1.6em;
-    font-weight: bold;
-    color: var(--clr_accent2);
-    padding-top: 0.5em;
-    padding-bottom: 0.5em;
-    line-height: 1;
-}
-
-.subtitle {
-    text-align: center;
-    font-weight: bold;
-    font-size: 1.2em;
-    color: var(--clr_accent1);
-    padding-bottom: 0.5em;
-    line-height: 1;
-}
-
-// Headings 
-h1 {
-    font-size: 2.0em;
-    font-weight: normal;
-    color: var(--clr_accent1);
-    margin-top: 0.5em;
-    margin-bottom: 0.2em;
-}
-
-h2 {
-    font-size: 1.5em;
-    font-weight: bold;
-    color: var(--clr_accent2);
-    margin-top: 0.5em;
-    margin-bottom: 0.2em;
-}
-
-h3 {
-    font-size: 1.2em;
-    font-weight: bold;
-    color: var(--clr_accent2);
-    margin-top: 0.2em;
-}
-
-h4 {
-    font-size: 1.2em;
-    font-weight: bold;
-    font-style: italic;
-    color: black;
-    margin-top: 0.2em;
-}
-
-h5 {
-    font-size: 1.1em;
-    font-weight: bold;
-    text-decoration: underline;
-    color: black;
-    margin-top: 0.2em;
-}
-
-h6 {
-    font-size: 1.1em;
-    font-weight: bold;
-    text-decoration: none;
     color: black;
     margin-top: 0.2em;
 }
@@ -474,35 +267,81 @@ h1 a:visited, h2 a:visited, h3 a:visited, h4 a:visited, h5 a:visited, h6 h:visit
 }
 
 h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover, h5 a:hover, h5 a:hover, h6 a:hover {
-    color: var(--clr_link);
+    color: $clr_link;
     text-decoration: underline;
+    background-color: $clr-link-hover-bg;
 }
 
-// horizontal rule 
-hr {
-    border: 0;
-    height: 2px;
-    background-image: var(--gradient_hr);
-    width: 100%;
+p {
+    margin-bottom: 1em;
 }
 
-// code blocks 
+em, i {
+    @include playfairItalic;
+}
+
+strong, b {
+    font-weight: bold;
+}
+
+ul {
+    list-style: disc;
+    margin-left: 1.5em;
+    margin-bottom: 0.5em;
+    padding: 0;
+}
+
+ol {
+    list-style: decimal;
+    margin-left: 1.5em;
+    margin-bottom: 0.5em;
+    padding: 0;
+}
+
+blockquote {
+    quotes: none;
+    margin-left: 2em;
+    margin-bottom: 1em;
+    border-left: 0.2rem solid $an-gold-dk;
+    padding-left: 0.5em;
+}
+
+q {
+    quotes: '“' '”'
+}
+
+// Links 
+a {
+    text-decoration: underline;
+    color: $clr-link;
+}
+
+a:hover {
+    background-color: $clr-link-hover-bg;
+}
+
+a:visited, .linkvisited {
+    text-decoration: underline dotted;
+}
+
+// inline code blocks 
 code {
-    font: 0.9em "Lucida Console", Monaco, monospace;
+    font-family: Consolas, Monaco, monospace;
     color: black;
-    background-color: var(--clr_code_bg);
+    background-color: $clr_code_bg;
     padding: 0 3px 0 3px;
+    border-radius: 3px;
 }
 
 pre {
-    font: 0.9em "Lucida Console", Monaco, monospace;
+    font-family: Consolas, Monaco, monospace;
     color: black;
-    background-color: var(--clr_code_bg);
-    padding: 8px;
+    background-color: $clr_code_bg;
+    padding: 0.5em;
     border-width: 1px;
     border-style: ridge;
-    border-radius: 5px;
-    border-color: black;
+    border-radius: 0.25em;
+    border-color: $clr_code_border;
     margin-bottom: 1em;
 }
 
@@ -511,6 +350,13 @@ pre code {
     color: inherit;
     background-color: inherit;
     padding: 0;
+}
+
+hr {
+    border: none;
+    height: 0.1em;
+    background-color: $clr_code_border;
+    margin-bottom: 1em;
 }
 
 // Tables 
@@ -525,7 +371,7 @@ table th {
 }
 
 table th, table td {
-    border: 1px solid black;
+    border: 1px solid $clr_table_border;
     padding: 6px 13px;
 }
 
@@ -538,147 +384,3 @@ table.layout th, table.layout td {
     border: 0px none white;
     padding: 0;
 }
-
-// ========= Column Layout ========= 
-#frame-columns {
-    max-width: 75em;
-    margin: 0 auto;
-}
-
-#columns {
-    display: block;
-    border: none;
-    margin: auto;
-}
-
-#column1 {
-    display: table-cell;
-    padding-right: 0.5em;
-    min-width: 22em;
-}
-
-#column2 {
-    display: table-cell;
-    width: 18em;
-}
-
-@media only screen and (max-width: 40em) {
-    #column1 {
-        display: block;
-    }
-
-    #column2 {
-        display: block;
-    }
-}
-
-// ========= Blogger-Specific Styles ========= 
-
-.clear {
-    clear: both;
-}
-
-// The header before a set of posts on a particular date.
-On the main page this appears before each new date.
-On a post page this appears right before the post header.
-
-.date-header {
-    font-size: 1em;
-    font-weight: normal;
-    color: var(--clr_accent2);
-    margin-top: 0.5em;
-    margin-bottom: 0;
-}
-
-.post-outer {
-}
-
-.post-outer::after {
-    // Draw a gradient line between blog posts 
-    content: "";
-    clear: both;
-    display: table;
-    background-color: black;
-    height: 0.2em;
-    width: 100%;
-    margin-top: 1em;
-}
-
-// The title of a particular post. Blogger uses h3 but we make the style match h1. 
-.post-title {
-    font-size: 2.0em;
-    font-weight: normal;
-    color: var(--clr_accent1);
-    margin-top: 0.2em;
-    margin-bottom: 0.2em;
-}
-
-.post-header {
-}
-
-.post-body {
-}
-
-.post-footer {
-}
-
-// Widget titles are <h2>. The second column where my controls are located is class='sidebar' 
-.sidebar h2 {
-    margin: 1.6em 0 .5em;
-    padding: 4px 5px;
-    background-color: #ffd595; // TODO: Add to color set 
-    font-size: 100%;
-    font-weight: bold;
-    color: #333333; // TODO: Probably change to black 
-}
-
-// Customize the social media links 
-.post-comment-link {
-    padding: 0 0.5em;
-}
-
-.post-backlinks {
-    display: none;
-}
-
-// Customize the previous, next, and home links to look like buttons. 
-.blog-pager-older-link, .blog-pager-newer-link, .home-link {
-    display: inline-block;
-    padding: 5px;
-    color: white;
-    background-color: var(--clr_accent2);
-    border: 1px solid black;
-    border-radius: 5px;
-    text-decoration: none;
-}
-
-.blog-pager-older-link:hover, .blog-pager-newer-link:hover, .home-link:hover {
-    color: white;
-    text-decoration: none;
-    background-color: var(--clr_accent2);
-}
-
-.blog-pager-older-link:visited, .blog-pager-newer-link:visited, .home-link:visited {
-    color: white;
-    text-decoration: none;
-    background-color: var(--clr_accent2);
-}
-
-.blog-pager {
-    margin-top: 0.2em;
-    text-align: center;
-}
-
-.blog-pager-newer-link {
-    float: left;
-}
-
-.blog-pager-older-link {
-    float: right;
-}
-
-.blog-feeds {
-    display: none;
-}
-
-*/
