@@ -28,7 +28,6 @@ exclude:
 # Setup
 title:            OfThat
 tagline:          'Brandt Redd on Education, Technology, Cybersecurity, and Trust'
-description:      'Description placeholder'
 url:              http://www.ofthat.com
 baseurl:          /
 
