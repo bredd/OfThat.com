@@ -4,12 +4,14 @@ plugins:
 timezone: America/Denver
 encoding: utf-8
 markdown: kramdown
-highlighter: ruby
-
-# Permalinks
-permalink:        /:year/:month/:title:output_ext
-
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
 exclude:
+  - README.md
+  - LICENSE
+  - LICENSE.md
+  - docker-compose.yml
   - _site/
   - .sass-cache/
   - .jekyll-cache/
@@ -22,18 +24,31 @@ exclude:
   - vendor/gems/
   - vendor/ruby/
   - CNAME
-  - docker-compose.yml
-  - LICENSE.md
 
-# Setup
+permalink:        /:year/:month/:title:output_ext
+
 title:            OfThat
-tagline:          'Brandt Redd on Education, Technology, Cybersecurity, and Trust'
+tagline:          'Brandt Redd on<br/>Education,<br/>Technology,<br/>Cybersecurity,<br/>and Trust'
 url:              http://www.ofthat.com
 baseurl:          /
-
 author:
   name:           'Brandt Redd'
   url:            https://brandtredd.org
-
 paginate:         6
 
+sass:
+  sass_dir: _sass
+
+# In defaults, supported values for type are "pages", "posts", "drafts", and any collection
+defaults:
+  -
+    scope:
+      path: ""
+    values:
+      layout: default
+  -
+    scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
