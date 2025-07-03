@@ -18,6 +18,10 @@
     {% include header.html %}
     <main>
         {% include post-article.html post=page %}
+        <div class='post-prevnext'>
+            <a {% if page.previous.url %} href='{{ page.previous.url }}' {% else %} href='#' class='disabled' {% endif %}>Prev</a>
+            <a {% if page.next.url %} href='{{ page.next.url }}' {% else %} href='#' class='disabled' {% endif %}>Next</a>
+        </div>
     </main>
 </body>
 </html>

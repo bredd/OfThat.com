@@ -100,13 +100,28 @@ h1, h2, h3, h4, h5, h6 {
 //}
 
 // === Primary Layout ========================================================
+
+@mixin bordered($fg-color: black, $bg-color: white) {
+    color: $fg-color;
+    background-color: $bg-color;
+    margin: 2px 0 1rem 0;
+    padding: 0.75rem;
+    border: 2px solid $an-purple;
+    border-radius: 0.75em;
+    box-shadow: 0 0 0 2px $bg-color;
+}
+
+:root {
+    font-size: 13pt;
+}
+
 body {
     // Default text appearance
     @include robotoFlex;
 
     // Layout
     height: 100vh;
-    display: flex;
+    display: block flex;
     padding: 1rem;
 
     // Background
@@ -126,28 +141,19 @@ main {
 }
 
 article {
+    @include bordered;
     min-height: 25rem;
-    margin: 2px 0 1rem 0;
     background-color: white;
     color: black;
-    padding: 0.75rem;
-    border: 2px solid $an-purple;
-    border-radius: 0.75em;
-    box-shadow: 0 0 0 2px white;
 }
 
 // === Header ================================================================
 // We call this a header but really it's a sidebar
 header {
+    @include bordered(black, $an-green-lt);
     width: 12rem;
     min-width: 12rem;
     flex-grow: 0;
-    background-color: $an-green-lt;
-    color: black;
-    padding: 0.75rem;
-    border: 2px solid $an-purple;
-    border-radius: 0.75em;
-    box-shadow: 0 0 0 2px $an-green-lt;
     display: block flex;
     flex-direction: column;
 
@@ -212,6 +218,7 @@ header {
 // === Narrow Screens (e.g. Phones) ==========================================
 @media screen and (max-width: 50rem) {
     body {
+        height: auto;
         flex-direction: column;
         padding: 0 0.5rem;
     }
@@ -462,4 +469,33 @@ table.layout th, table.layout td {
 
 .share-button:hover span {
     visibility: visible;
+}
+
+// ===========================================================================
+// Navigation Buttons
+.post-prevnext {
+    display: block flex;
+    justify-content: space-between;
+
+    a {
+        @include bordered($clr-link, white);
+        @include amarante;
+        display: block inline;
+        min-width: 4em;
+        text-align: center;
+        font-size: 1.75em;
+        padding: 0.5rem 0;
+        text-decoration: none;
+    }
+
+    a:hover {
+        background-color: $clr-link-hover-bg;
+        text-decoration: underline;
+    }
+
+    a.disabled {
+        pointer-events: none;
+        color: $an-grey;
+        cursor: default;
+    }
 }
