@@ -9,4 +9,5 @@
         <a class='share-button icon_email' href='mailto:?subject={{ include.post.title | cgi_escape }}&body=Post%3A%20{{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Share by EMail</span></a>
         <a class='share-button icon_a2a' href='https://www.addtoany.com/share?linkurl={{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Anywhere Else</span></a>
     </div>
+    <div><a href='{{ include.post.url }}'>Permalink</a></div>
 </article>
