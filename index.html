@@ -17,13 +17,13 @@ title: Home
 <body>
     {% include header.html %}
     <main>
-        {% for post in paginator.posts %}
+        {% for post in site.posts limit:site.home_posts %}
           {% include post-article.html post=post %}
         {% endfor %}
 
         <div class='post-prevnext'>
-            <a {% if paginator.previous_page %} href='{{ paginator.previous_page_path }}' {% else %} href='#' class='disabled' {% endif %}>Prev</a>
-            <a {% if paginator.next_page %} href='{{ paginator.next_page_path }}' {% else %} href='#' class='disabled' {% endif %}>Next</a>
+            <a href='{{ site.posts[site.home_posts].url }}'>Prev</a>
+            <a href='#' class='disabled'>Next</a>
         </div>
     </main>
 </body>

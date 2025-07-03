@@ -1,6 +1,3 @@
-plugins:
-  - jekyll-paginate
-
 timezone: America/Denver
 encoding: utf-8
 markdown: kramdown
@@ -34,7 +31,7 @@ baseurl:          /
 author:
   name:           'Brandt Redd'
   url:            https://brandtredd.org
-paginate:         6
+home_posts: 4
 
 sass:
   sass_dir: _sass
