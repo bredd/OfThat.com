@@ -1,0 +1,21 @@
+---
+title: Directory of Posts
+---
+<div class="directory">
+{% capture directory_year %}0{% endcapture %}
+{% for post in site.posts %}
+    {% capture post_year %}{{post.date | date: "%Y"}}{% endcapture %}
+    {% if post_year != directory_year %}
+        {% capture directory_year %}{{ post_year }}{% endcapture %}
+        {% if forloop.first != true %}
+            </ul>    
+        {% endif %} 
+        <h2>{{ post_year }}</h2>
+        <ul>
+    {% endif %}
+    <li><a href="{{ post.url }}">{{ post.title }}</a></li>
+    {% if forloop.last %}
+        </ul>
+    {% endif %}
+{% endfor %}
+</div>
