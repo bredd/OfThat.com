@@ -1,12 +1,15 @@
 ---
 layout: post
 title: Example content
+image: /images/cougar.svg
 ---
 
 
 <div class="message">
   Howdy! This is an example blog post that shows several types of HTML content supported in this theme.
 </div>
+
+![A Cougar](/images/cougar.svg){: style="width: 8em; float: right;"}
 
 Cum sociis natoque penatibus et magnis <a href="#">dis parturient montes</a>, nascetur ridiculus mus. *Aenean eu leo quam.* Pellentesque ornare sem lacinia quam venenatis vestibulum. Sed posuere consectetur est at lobortis. Cras mattis consectetur purus sit amet fermentum.
 

@@ -1,27 +1,8 @@
-<!DOCTYPE html>
-<html lang='en-us'>
-<head>
-    {% include common-head.html %}
-    <meta property='og:title' content='{{ page.title}}'/>
-    <meta property='og:type' content='article' />
-    <meta property='og:url' content='{{ page.url | absolute_url }}' />
-    {% if page.description -%}
-    <meta property='og:description' content='{{ page.description }}' />
-    {% endif -%}
-    {%- if page.image -%}
-    <meta property='og:image' content='{{ page.image | absolute_url }}' />
-    {% endif -%}
-    <meta property='og:site_name' content='{{ site.title }}' />
-    <meta name='twitter:card' content='summary_large_image' />
-</head>
-<body>
-    {% include header.html %}
-    <main>
-        {% include post-article.html post=page %}
-        <div class='post-prevnext'>
-            <a {% if page.previous.url %} href='{{ page.previous.url }}' {% else %} href='#' class='disabled' {% endif %}>Prev</a>
-            <a {% if page.next.url %} href='{{ page.next.url }}' {% else %} href='#' class='disabled' {% endif %}>Next</a>
-        </div>
-    </main>
-</body>
-</html>
+---
+layout: bare
+---
+{% include post-article.html post=page %}
+<div class='post-prevnext'>
+    <a {% if page.previous.url %} href='{{ page.previous.url }}' {% else %} href='#' class='disabled' {% endif %}>Prev</a>
+    <a {% if page.next.url %} href='{{ page.next.url }}' {% else %} href='#' class='disabled' {% endif %}>Next</a>
+</div>
