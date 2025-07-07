@@ -27,7 +27,6 @@ permalink:        /:year/:month/:title
 title:            OfThat
 tagline:          'Brandt Redd on<br/>Education,<br/>Technology,<br/>Cybersecurity,<br/>and Trust'
 url:              http://next.ofthat.com
-baseurl:          /
 author:
   name:           'Brandt Redd'
   url:            https://brandtredd.org
