@@ -25,7 +25,7 @@ exclude:
 permalink:        /:year/:month/:title
 
 title:            OfThat
-tagline:          'Brandt Redd on<br/>Education,<br/>Technology,<br/>Cybersecurity,<br/>and Trust'
+tagline:          'Brandt Redd on Education, Technology, Cybersecurity, and Trust'
 url:              http://next.ofthat.com
 author:
   name:           'Brandt Redd'

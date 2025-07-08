@@ -500,3 +500,19 @@ table.layout th, table.layout td {
         cursor: default;
     }
 }
+
+.stuff {
+    @include bordered(black, $an-green-lt);
+    @include amarante;
+    margin-top: 5em;
+    font-size: 10pt;
+    width: 24em;
+    height: 24em;
+    display: flex;
+    flex-direction: column;
+
+    .a {
+        color: $an-purple;
+        font-size: 1.5em;
+    }
+}

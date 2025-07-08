@@ -1,5 +1,6 @@
 ---
 title: About OfThat.com
+description: "OfThat.com: Brandt Redd on Education, Technology, Cybersecurity, and Trust."
 ---
 
 I started [OfThat.com]() in 2009 while CTO and Senior Software Developer at [Agilix Labs](). Little did I know that my career was about to take a sudden turn. In 2010 I was recruited by the [Gates Foundation](http://www.gatesfoundation.org) to lead their education technology strategy. That took me out of the back office where I ran IT and wrote software and thrust me into the spotlight. It also gave me unique opportunities to learn from top learning scientists. From the Gates Foundation I moved into the CTO position at the [Smarter Balanced Assessment Consortium](https://smarterbalanced.org/). Along the way, I have shared my favorite ideas here on this blog. 

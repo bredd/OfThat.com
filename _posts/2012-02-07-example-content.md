@@ -2,7 +2,7 @@
 layout: post
 title: Example content
 image: /images/cougar.svg
-description: "Creating a sample article for a blog lets you exercise all of the elements to ensure that they all appear and work properly. Even better is to include metadata to test social media markup."
+description: "Creating a sample article for a blog lets you exercise all of the elements and to include metadata to test social media markup."
 ---
 
 <div class="message">
