@@ -2,8 +2,8 @@
 layout: post
 title: Example content
 image: /images/cougar.svg
+description: "Creating a sample article for a blog lets you exercise all of the elements to ensure that they all appear and work properly. Even better is to include metadata to test social media markup."
 ---
-
 
 <div class="message">
   Howdy! This is an example blog post that shows several types of HTML content supported in this theme.
