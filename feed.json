@@ -10,7 +10,7 @@ layout: none
   "favicon": "{{ '/favicon.ico' | absolute_url }}",
   {% if site.author -%}
   "author": {
-    "name": {{ site.author | jsonify }}
+    "name": {{ site.author.name | jsonify }}
   },
   {%- endif -%}
   "items": [    
