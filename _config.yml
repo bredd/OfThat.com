@@ -26,11 +26,16 @@ permalink:        /:year/:month/:title
 
 title:            OfThat
 tagline:          'Brandt Redd on Education, Technology, Cybersecurity, and Trust'
+description:      'Brandt Redd on Education, Technology, Cybersecurity, and Trust'
 url:              http://next.ofthat.com
 author:
   name:           'Brandt Redd'
   url:            https://brandtredd.org
 home_posts: 4
+
+feed_items: 20
+feed_update_period: weekly
+feed_update_frequency: 1
 
 sass:
   sass_dir: _sass

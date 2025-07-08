@@ -1,0 +1,31 @@
+---
+layout: none
+---
+{
+  "version": "https://jsonfeed.org/version/1",
+  "title": {{ site.title | jsonify }},
+  "description": {% if site.description %}{{ site.description | jsonify }}{% endif %},
+  "home_page_url": "{{ '/' | absolute_url }}",
+  "feed_url": "{{ page.url | absolute_url }}",
+  "favicon": "{{ '/favicon.ico' | absolute_url }}",
+  {% if site.author -%}
+  "author": {
+    "name": {{ site.author | jsonify }}
+  },
+  {%- endif -%}
+  "items": [    
+{% assign feed_items = site.feed_items | default: 10 -%}
+{%- for post in site.posts limit:feed_items -%}
+   {
+      "id": "{{ post.url | absolute_url }}",
+      "url": "{{ post.url | absolute_url }}",
+      "title": {{ post.title | jsonify }},
+      "content_html": {{ post.content | jsonify  }},
+      {% if post.image -%}
+      "image": "{{ post.image | absolute_url }}",
+      {% endif -%}
+      "date_published": "{{ post.date | date_to_xmlschema }}"
+      }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
