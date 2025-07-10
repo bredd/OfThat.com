@@ -1,0 +1,66 @@
+---
+title: "Education Technology Readiness - Preventing the Unexpected"
+date: 2013-06-22
+updated: 2013-06-24
+tags: edtech education
+---
+<a href="/images/2013-06-22-img0.png" imageanchor="1" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;">
+  <img border="0" height="83" src="/images/2013-06-22-img0.png" width="320" />
+</a>It's the first day of a new blended learning program. You've figured out how to acquire computers for all of the students. You've chosen a really exciting online curriculum that includes adaptive learning. You've spent the summer learning how the system works, adding personal touches to the lessons and preparing to coach the students. You've gone to the classroom, made sure it has Wi-Fi coverage. Tested bandwidth and played videos. The students arrive, log into their laptops... and everything crashes.<br />
+<br />
+Technology readiness is a new concern for state and district technology directors. With high-stakes assessments going on, concerns are even higher. The <a href="http://www2.ed.gov/programs/racetothetop-assessment/awards.html">RTTA Assessment Consortia</a> have collaborated on a <a href="https://www.techreadiness.net/">Technology Readiness Tool</a> that states and districts are using to survey and report on their preparedness to perform assessments. <a href="http://www.smarterbalanced.org/">Smarter Balanced</a> and <a href="http://www.parcconline.org/">PARCC</a> have added <a href="http://www3.cde.ca.gov/sbactechcalc/">Technology Readiness Calculators</a> that help districts and schools perform capacity planning.<br />
+<br />
+But there are a bunch of things that go wrong that are overlooked by conventional planning and testing. Some of them are even missed by experienced network technicians. It's not that the tools above are flawed. It's the nature of these kinds of problems that require them to be addressed in a different way. Today I hope to prevent them from biting you. The following list isn't comprehensive. But it's a good start.<br />
+<br />
+<strong>Inadequate Bandwidth</strong><br />
+This is why things work when you try them the night before, but on the first day of class, with 30 students all trying to stream video at the same time it all falls apart. It's a well-known issue and bandwidth planning <em>is</em> a key part of the planning tools I mentioned above. Still, this is important enough that it bears an additional mention.<br />
+<br />
+<a href="http://www.educationsuperhighway.org/">EducationSuperhighway</a> is doing a survey of actual in-classroom bandwidth and using that data to advocate for better connectivity. They use a bandwidth test and ask teachers and educators to run it periodically. While they acknowledge the weaknesses of this approach (listed below) getting a lot of samples will increase the accuracy of their reports. So, if you work in a school, please go to <a href="http://schoolspeedtest.org/">SchoolSpeedTest.org</a> and run their test from time to time. Not only will it inform you but it will also contribute to nationwide advocacy for school bandwidth.<br />
+<br />
+<strong>Mismeasurement of Bandwidth</strong><br />
+Bandwidth tests like SchoolSpeedTest.org are useful tools but they can be misleading. Most internet service providers offer "burst speed" in excess of the guaranteed bandwidth. Consider a municipal ISP. Perhaps they purchase 10Gbps of bandwidth from their upstream provider and parcel it out to 100 customers at 100Mbps each. None of those customers will use all of their bandwidth all of the time. So the ISP lets them burst beyond 100Mbps, using some of their neighbors' unused bandwidth. So, if you do a bandwidth test at a favorable time, the result could be much higher than what's guaranteed by your ISP.<br />
+<br />
+On the other hand, I've visited with schools who get much lower performance in their classrooms than what they pay for. In their cases, outdated networking equipment or problems with their wireless networking create a bottleneck that slows things below their purchased capacity.<br />
+<br />
+<strong>Inadequate Access Point Capacity</strong><br />
+Wireless networking bridges to wired networking through access points positioned around the building. Home networks combine the access point with the router. But commercial networks usually have one or two routers for the whole building with access points positioned strategically throughout.<br />
+<br />
+Any access point has a limit to the number of computers it can serve. Consumer grade devices have a lower capacity but even commercial units can be overwhelmed if you get too many devices in the same room. Most people know that the access point's bandwidth (typically 54Mbps) is shared among all connected devices. But you can't just test the bandwidth in a room with a single computer and then divide by the expected number of computers to get available bandwidth. There's bandwidth overhead to each connection and there's a ceiling on the total number of computers that can be supported by a single access point. The max device count varies from model to model but it's always there.<br />
+<br />
+<strong>Interference Between Access Points</strong><br />
+One way to address access point capacity limits is to use more of them. But if you pack them too closely together they will interfere with each other -- thereby impairing your capacity rather than building it.<br />
+<br />
+<strong>Interference From Other Devices</strong><br />
+The 2.4Ghz band used by most Wi-Fi devices is also used by Bluetooth, some cordless phones, and many other devices. The 5Ghz band is also available for Wi-Fi but it isn't supported by as many devices and it has a shorter range. Microwave ovens also happen to be in the 2.4Ghz band. Poorly shielded units can jam all network traffic in their vicinity.<br />
+<br />
+<strong>Bluetooth Keyboards</strong><br />
+This particular case of device interference deserves special attention. Smarter Balanced supports iPads and other tablet devices as acceptable testing devices. However, <a href="http://www.smarterbalanced.org/smarter-balanced-assessments/technology/">we require a physical keyboard when taking assessments</a>. Typically, people use wireless Bluetooth keyboards with iPads. As noted above, Bluetooth operates on the same frequency band as most Wi-Fi networks. It's not noticeable when three or four keyboards are in a room but when 30 get going, there can be significant interference with the WiFi network. The network won't go down, but it's bandwidth will be impaired.<br />
+<br />
+Keyboards and other input devices can also interfere with each other. For example, <a href="http://www.logitech.com/images/pdf/emea_business/2.4ghz_white_paper.pdf">Logitech's recommended density</a> for their wireless keyboards and mice is far lower than a typical computer lab. Another danger is that students might mix up the keyboards among the devices. Finally, wireless devices have batteries to maintain.<br />
+<br />
+Conveniently, Logitech and other manufacturers now <a href="http://news.logitech.com/press-release/consumer-products/logitech-introduces-its-first-keyboard-ipad-specially-designed-class">offer wired keyboards for iPads</a>.<br />
+<br />
+<strong>Inadequate Router Capacity</strong><br />
+In addition to bandwidth limits, routers have a number of other capacity limitations. Every open internet connection requires dedicated router capacity, even if it's idle. A lower-end router may not be able to handle more than 50 or 100 devices at a time.<br />
+<br />
+<strong>Too Few Network Addresses</strong><br />
+Routers also typically manage network address assignment. In a using the <a href="http://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol">DHCP</a> protocol, routers "lease" out addresses from their pool. Home routers typically have a pool of 100 or fewer addresses. Even commercial routers in their default configuration may not have a pool bigger than 250. Lease time is also important. A typical router configuration might have a pool of 200 addresses and give out week-long leases. In such a situation, if more than 200 devices come through the doors of the school in a week's period all of the addresses could be used up even if fewer than that number are present at any particular time.<br />
+<br />
+<strong>Insufficient Power or Cooling in the Room</strong><br />
+If you're setting up a temporary computer lab (e.g. for year-end testing) you may find that the room hasn't been wired with enough power for the number of systems you set up. Also, a desktop computer with monitor puts out about as much heat as a person. So adding 30 computers to a room meant for 30 people can double the cooling requirement. Laptops and tablets consume less power and generate less heat but the demand is still notable.<br />
+<br />
+<strong><u>Averting Problems</u></strong><br />
+Here are some ideas on how to prevent problems like the above before they happen:<br />
+<ul>
+<li><strong>Plan Ahead:</strong> Make sure the expected infrastructure is in place well in advance of key days (first day of school, first testing day) so that you have time to check everything out.</li>
+<li><strong>Wired is Better:</strong> Wired networking has much greater capacity and reliability than wireless. Wired input devices are naturally tethered to the corresponding device and don't require batteries.</li>
+<li><strong>Read the Specs.:</strong> Don't just test your bandwidth. Find out from your ISP how much is guaranteed. And compare your purchased capacity against your tested bandwidth. Likewise, don't just test the wireless network, look up the capacity specifications of your access points and routers and make sure they meet your needs.</li>
+<li><strong>Hire a Tech:</strong> Get a trained network technician on staff, or at least under contract, and have them do a site survey.</li>
+<li><strong>Do a Scale Test:</strong> Load a room with the expected number of devices and get that many people to exercise them all at once.</li>
+<li><strong>Identify Interference Points:</strong> Who shares your internet connection? What other rooms share an access point? What facilities share a router? What is between the access point and its intended devices? (walls, furniture, etc.) Do any of the barriers move?</li>
+<li><strong>Build In Redundancy:</strong> Install redundant devices at key places (e.g. routers and access points). If redundancy isn't affordable, have spare equipment available on-site.</li>
+<li><strong>Map Your Network and Document Your Configurations:</strong> List everything you would want to know when troubleshooting or replacing a defective item.</li>
+</ul>
+Despite the best planning, unexpected problems are still going to occur. In the first years of online learning and assessment they may be painfully frequent. So a final recommendation is to <strong>Handle Crises with Grace</strong>. Develop a contingency plan. Be ready with an alternative activity when the systems go down. For testing, build excess days into the testing window in case you have to cancel for a day. If we plan well, technology will be a blessing and not a burden for education.<br />
+<br />
+<em>Updated 24 June 2013 to add information about SchoolSpeedTest.org.</em>

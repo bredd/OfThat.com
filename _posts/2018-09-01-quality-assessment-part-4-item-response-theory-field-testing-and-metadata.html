@@ -1,0 +1,86 @@
+---
+title: "Quality Assessment Part 4: Item Response Theory, Field Testing, and Metadata"
+date: 2018-09-01
+updated: 2022-11-11
+tags: edtech assessment education
+---
+<p>
+  <em>This is part 4 of a 10-part series on building high-quality assessments.</em>
+</p>
+<ul>
+<li><em>Part 1: <a href="https://www.ofthat.com/2018/08/quality-assessment-part-1-quality.html">Quality Factors</a></em></li>
+<li><em>Part 2: <a href="https://www.ofthat.com/2018/08/quality-assessment-part-2-standards-and.html">Standards and Content Specifications</a></em></li>
+<li><em>Part 3: <a href="https://www.ofthat.com/2018/08/quality-assessment-part-3-items-and.html">Items and Item Specifications</a></em></li>
+<li><strong>Part 4: Item Response Theory, Field Testing, and Metadata</strong></li>
+<li><em>Part 5: <a href="https://www.ofthat.com/2018/09/quality-assessment-part-5-blueprints.html">Blueprints and Computerized-Adaptive Testing</a></em></li>
+<li><em>Part 6: <a href="https://www.ofthat.com/2018/10/quality-assessment-part-6-achievement.html">Achievement Levels and Standard Setting</a></em></li>
+<li><em>Part 7: <a href="https://www.ofthat.com/2018/10/quality-assessment-part-7-securing-test_16.html">Securing the Test</a></em></li>
+<li><em>Part 8: <a href="https://www.ofthat.com/2018/11/quality-assessment-part-8-test-reports.html">Test Reports</a></em></li>
+<li><em>Part 9: <a href="https://www.ofthat.com/2019/01/quality-assessment-part-9-frontiers.html">Frontiers</a></em></li>
+<li><em>Part 10: <a href="https://www.ofthat.com/2020/11/quality-assessment-part-10-scoring-tests.html">Scoring Tests</a></em></li>
+</ul>
+
+<a href="/images/2018-09-01-img0-drafting-tools-triangle.jpg"><img alt="Drafting tools - triangle, compass, ruler." height="271" src="/images/2018-09-01-img0-drafting-tools-triangle.jpg" style="float: right; margin: 5px;" width="250" /></a>
+
+<p>Consider a math quiz with the following two items:</p>
+<div style="border: 1px solid black; margin: 0px 0px 1em 4em; padding: 1em; width: 15em;">Item A:
+<p>x = 5 - 2<br />
+What is the value of x?</p>
+</div>
+<div style="border: 1px solid black; margin: 0px 0px 1em 4em; padding: 1em; width: 15em;">Item B:
+<p>x<span style="font-size: smaller; vertical-align: super;">2</span> - 6x + 9 = 0<br />
+What is the value of x?</p>
+</div>
+<p>George gets item A correct but gets the wrong answer for item B. Sally has the wrong answer for A but answers B correctly. Using traditional scoring, George and Sally each get 50%.</p>
+<p>A more sophisticated quiz might assign 2 points to item A and 6 points to item B (recognizing that B is harder than A). Under such a scoring system, George would get 25% and Sally would get 75%.</p>
+<p>But the score is still short on meaning. George scored 25% of what? Sally scored 75% of what?</p>
+<p>An even more sophisticated model should acknowledge that knowing how to solve quadratics (item B) is evidence that the student can also perform subtraction (item A). Such a model would position George somewhere between first grade (<a href="http://www.corestandards.org/Math/Content/1/OA/C/6/">single-digit subtraction</a>) and High School (<a href="http://www.corestandards.org/Math/Content/HSA/SSE/B/3/a/">solving quadratics</a>). That same model would indicate that Sally either guessed correctly on item B or made a mistake on item A that's not representative of her skill. Due to the conflicting evidence, we are less sure about Sally's skill level than George's. For both students, more items would be required to gain greater confidence in their skill levels.</p>
+<h2 id="IRT">Item Response Theory</h2>
+<p><a href="https://en.wikipedia.org/wiki/Item_response_theory">Item Response Theory</a> or IRT is a statistical method for describing how student performance on assessment items relates to their skill in the area the item was designed to measure.</p>
+<p>The "three parameter logistic model" (3PL) for IRT describes the probability that a student of a certain skill level will answer the item correctly. Student proficiency is represented by θ (theta) and the three <em>item</em> parameters are a, b, and c. They represent the following factors:</p>
+<ul>
+<li><em>a</em> = Discrimination. This value indicates how well the item discriminates between proficient students and those who have not yet learned this skill.</li>
+<li><em>b</em> = Difficulty. This value indicates how difficult an item is for the student to answer correctly.</li>
+<li><em>c</em> = Guessing. The probability that a student might guess the correct response. For a four-item multiple-choice question, this would be 0.25 because the student has a one-in-four chance of guessing the right answer.</li>
+</ul>
+<p>From these parameters we can create an <em id="ICC">item characteristic curve</em>. The formula is as follows:</p>
+<a href="/images/2018-09-01-img1-formula-p-c.jpg"><img alt="formula: p=c+(1-c)/(1+e^(-a(θ-b))" height="96" src="/images/2018-09-01-img1-formula-p-c.jpg" width="280" /></a>
+<p>This is much easier to understand in graph form. So I loaded it into the <a href="https://www.desmos.com">Desmos</a> graphing calculator.</p>
+<iframe frameborder="0" height="420px" src="https://www.desmos.com/calculator/sanzwwisog" style="border: 1px solid #ccc;" width="800px"></iframe>
+<p>The vertical (y) axis indicates the probability that a student will answer the item correctly. The horizontal (y) axis is student proficiency (represented by θ in the equation). You can move the sliders to change the <em>a</em>, <em>b</em>, and <em>c</em> parameters and see how different items would be represented in an item characteristic curve.</p>
+<p>In addition to this "three-parameter" model, there are other IRT models but they all follow this same basic premise: The function represents the probability that a student of given skill (represented by θ, theta) will answer the question correctly. At least one parameter of the function represents the difficulty of the question. For items scored on multi-point scale, there are difficulty parameters (typically d1, d2, etc.) representing the difficulty thresholds for each point value.</p>
+<h2>Scale Scores</h2>
+<p>The difficulty parameter <em>b</em>, and the student skill value θ, are on the same <em>logistic</em> scale and center on the skill level being measured. For example, if an item is written for grade 5 math, a <em>b</em> parameter of 0 means that the average 5th grade student should be able to answer the question correctly 50% of the time.</p>
+<p>Most assessments convert from this <em>theta score</em> into a <em>scale score</em> which is a consistent score reported to educators, students, and parents. For Smarter Balanced, the <a href="http://www.smarterbalanced.org/assessments/scores/">scale score ranges from 2000 to 3000</a> and represents skill levels from Kindergarten to High School Graduation. <em>Theta scores</em> are converted to <em>scale scores</em> <a href="https://bit.ly/2wBGSyD">using a polynomial function</a>.</p>
+<h2>Field Testing</h2>
+<p>So how do we come up with the <em>a</em>, <em>b</em>, and <em>c</em> parameters for a particular item? Based on the item type and potential responses we can predict <em>c</em> (guessing) fairly well but our experience at Smarter Balanced has shown that authors are not very good at predicting <em>b</em> (difficulty) or <em>c</em> (discrimination). To get an objective measure of these values we use a <em>field test</em>.</p>
+<p>In Spring 2014 <a href="https://portal.smarterbalanced.org/library/en/2014-field-test-report.pdf">Smarter Balanced held a field test</a> in which 4.2 million students completed a test - typically in either English Language Arts or Mathematics. Some students took both. For the participating schools and students, this was a practice test - gaining experience in administering and taking tests. Since the items were not yet calibrated, we could not reliably score the tests. For Smarter Balanced it offered critical data on more than 19,000 test items. For each item we gained more than 10,000 scored responses from students representing the target grades across all demographics.</p>
+<p>Psychometricians used these data, from students taking the test, to calculate the parameters (<em>a</em>, <em>b</em>, and <em>c</em>) for each item in the field test. The process of calculating IRT parameters from field test data is called <em>calibration</em>. Once items were calibrated we examined the parameters and the data to determine which items are approved for use in tests. For example, if <em>a</em> is too low then the question likely has a flaw. It may not measure the right skill or the answer key may be incorrect. Likewise, if the <em>b</em> parameter is different across demographic groups than the item may be sensitive to gender, cultural, or ethnic bias. Items from the field test that met statistical standards were approved and became the initial bank of items from which Smarter Balanced produces tests.</p>
+<p>Each year Smarter Balanced does an <em>embedded field test</em>. Each test that a student takes has a few new "field test" items included. These items do not contribute to the student's test score. Rather, the students' scored responses are used to calibrate the items. This way the test item bank is being constantly renewed. Other organizations like ACT and SAT follow the same practice of embedding field test questions in regular tests.</p>
+<p>To understand more about IRT, I recommend <a href="http://creative-wisdom.com/computer/sas/IRT.pdf">A Simple Guide to IRT and Rasch Modeling</a> by Ho Yu.</p>
+<h2>Item Metadata</h2>
+<p>The IRT parameters, alignment to standards, and other critical information are collected as <a href="https://en.wikipedia.org/wiki/Metadata">metadata</a> about each item. In most cases, metadata is represented as a set of name-value pairs. There are many formats for representing metadata and also many dictionaries of field definitions. Smarter Balanced uses the <a href="http://www.imsglobal.org/content/packaging/cpv1p1p4/imscp_bestv1p1p4.html#1671456">metadata structure from IMS Content Packaging</a> and draws field definitions from <a href="http://www.lrmi.net/specifications/lrmi_1/">The Learning Resource Metadata Initiative (LRMI)</a>, from <a href="https://schema.org/">Schema.org</a>, and from <a href="https://ceds.ed.gov">Common Education Data Standards (CEDS)</a>.</p>
+<p>Here are some of the most critical metadata elements for assessment items with links to their definitions in those standards:</p>
+<ul>
+<li><a href="https://schema.org/identifier">Identifier</a>: An number that uniquely identifies this item.</li>
+<li><a href="https://schema.org/educationalAlignment">PrimaryStandard</a>: An identifier of the principal skill the item is intended to measure. The skill would be described in an <a href="https://www.ofthat.com/2018/08/quality-assessment-part-2-standards-and.html">Achievement Standard or Content Specification</a>.</li>
+<li>SecondaryStandard: Optional identifiers of additional Achievement Standards or Content Specifications that the item measures.</li>
+<li><a href="https://ceds.ed.gov/CEDSElementDetails.aspx?TermxTopicId=38193">InteractionType</a>: The type of interaction (multiple choice, matching, short answer, essay, etc.).</li>
+<li><a href="https://ceds.ed.gov/CEDSElementDetails.aspx?TermxTopicId=39094">IRT Parameters</a>: The <em>a</em>, <em>b</em>, and <em>c</em> parameters or another parameter set for the Item Response Theory function.</li>
+<li>History: A record of when and how the item has been used to estimate how much it has been exposed.</li>
+</ul>
+<h2>Quality Factors</h2>
+<p>States, schools, assessment consortia, and assessment companies all maintain banks of assessment items from which they construct their assessments. There are a number of efforts underway to pool resources from multiple entities into large, joint item banks. The value of items in any such bank is <strong>multiplied tenfold</strong> if the items have consistent and reliable metadata regarding <strong>alignment to standards</strong> and <strong>IRT parameters</strong>.</p>
+<p>Here are factors to consider related to IRT Calibration and Metadata:</p>
+<ul>
+<li>Are all items field-tested and calibrated before they are used in an operational test?</li>
+<li>Is alignment to standards and content specifications an integral part of item writing?</li>
+<li>Are the identifiers used to record alignment consistent across the entire item bank?</li>
+<li>Is field testing an integral part of the assessment design?</li>
+<li>Are IRT parameters consistent and comparable across the entire bank?</li>
+<li>When sharing items or an item bank across multiple organizations, do all participants agree to contribute data (field testing and operational use) back to the bank?</li>
+</ul>
+<h2>Wrapup</h2>
+<p>Field testing can be expensive, inconvenient, or both. But without actual data from student performance we have no objective evidence that a particular assessment item measures what it's intended to measure at the expected level of difficulty.</p>
+<p>The challenges around field testing combined with the lack of training in IRT and related psychometrics have been kept these measures from being used in anything other than large-scale, high stakes tests. Nevertheless, it's concerning to me that final exams and midterms of great consequence are rarely, if ever, calibrated and validated. Greater collaboration among institutions, among curriculum developers, or both could achieve sufficient scale for calibrated tests to become more common.</p>
+    

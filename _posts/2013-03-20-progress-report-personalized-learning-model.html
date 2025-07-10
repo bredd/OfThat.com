@@ -1,0 +1,47 @@
+---
+title: "Progress Report: The Personalized Learning Model"
+date: 2013-03-20
+updated: 2013-03-20
+tags: 
+---
+A bit more than two years ago my colleagues and I at the Gates Foundation came up with the Personalized Learning Model. Eighteen months ago I <a href="http://www.ofthat.com/2011/10/personalized-learning-model.html">introduced it on this blog</a>. Two weeks ago, at <a href="http://sxswedu.com/">SXSWedu</a>, we celebrated the launch of <a href="http://inbloom.org/">inBloom</a> which is a set of services that support the Personalized Learning Model.<br />
+<br />
+<div class="separator" style="clear: both; text-align: center;">
+<a href="/images/2013-03-20-img0.png" imageanchor="1" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"><img border="0" height="312" src="/images/2013-03-20-img0.png" width="400" /></a></div>
+The concept of personalized learning was not new or unique to us. Indeed, we chose it because the benefits <a href="http://www.ofthat.com/2013/01/blooms-two-sigma-problem-revisited.html">have been well-proven</a>. Our model was a way to describe how technological supports could be designed to facilitate personalized learning. As we've been working on this for a couple of years now, it's time for a progress report.<br />
+<br />
+<b><u>Learning Objectives</u></b><br />
+In 2010 a consortium of states, coordinated by the <a href="http://ccsso.org/">Council of Chief State School Officers (CCSSO)</a> and the <a href="http://www.nga.org/">National Governor's Association (NGA)</a>, introduced the <a href="http://www.corestandards.org/">Common Core State Standards</a> for English/Literacy and Mathematics. They were rapidly <a href="http://www.corestandards.org/in-the-states">adopted by 45 U.S. states</a>. Having common standards across states is, of course, convenient but these standards seek to be an improvement on the previous generation.<br />
+<blockquote>
+The Common Core State Standards were written by building on the best and highest state standards in existence in the U.S., examining the expectations of other high performing countries around the world, and careful study of the research and literature available on what students need to know and be able to do to be successful in college and careers. No state in the country was asked to lower their expectations for their students in adopting the Common Core. The standards are evidence-based, aligned with college and work expectations, include rigorous content and skills, and are informed by other top performing countries. They were developed in consultation with teachers and parents from across the country so they are also realistic and practical for the classroom. (<a href="http://www.corestandards.org/resources/frequently-asked-questions">From the CCSS FAQ.</a>)</blockquote>
+In August of 2012, the CCSSO and NGA released <a href="http://www.corestandards.org/common-core-state-standards-official-identifiers-and-xml-representation">official identifiers and an XML representation</a> of the Common Core thereby facilitating alignment of digital learning resource to the core standards. Driven by the need to measure and prove coverage of the standards, <a href="http://assess4ed.net/group/gim-ccss-public-updates">finer-grained identifiers are being assigned</a> to individual learning objectives within the common core standards.<br />
+<br />
+The <a href="http://www.nextgenscience.org/">Next Generation Science Standards</a> are also under development with an expected release before the end of March. Following their release, state education boards will consider adoption.<br />
+<br />
+Postsecondary education is taking a different approach. There's little formal agreement between colleges and universities on the learning objectives that compose common courses. However, college and university departments are defining the objectives for core curriculum and there is growth in the sharing of these objectives within university systems. Colleges are also considering use of the Common Core for developmental education courses.<br />
+<br />
+<b><u>Student Data</u></b><br />
+<a href="https://ceds.ed.gov/">Common Education Data Standards</a> (CEDS) is a project to create a common <a href="http://www.ofthat.com/2012/10/ceds-and-four-layer-framework-for-data.html">data dictionary and logical data model</a> for education data. Applications that align to CEDS use the same definitions for data fields making data exchange easier and increasing fidelity.<br />
+<br />
+The <a href="https://inbloom.org/">inBloom Data Store</a> uses CEDS for its data model and ingests data in <a href="https://www.sifassociation.org/">SIF</a> and <a href="http://www.ed-fi.org/">Ed-Fi</a> data formats. It offers an API through which personalized learning applications can store and retrieve common student data. Security features preserve the privacy of data and ensure that only authorized people can access it.<br />
+<br />
+Newer data stores align student activity and assessment data to standard learning objectives. The goal is derive a model of what the student knows, what the student is learning and what the student has yet to learn. This enables rich reporting on student competency levels on an objective-by-objective basis and the stimulation of targeted interventions.<br />
+<br />
+<b><u>Content</u></b><br />
+I prefer to talk about educational content as learning activities. There are the traditional passive media such as reading, lectures, video and so forth. More engaging are interactive activities like virtual labs, simulations virtual worlds and games. For both active and passive content, education doesn't need special formats. The web content formats managed by the <a href="http://www.w3.org/">W3C</a> are adequate and well-supported. What is needed is a way to represent the alignment between the content or activities and the standard learning objectives.<br />
+<br />
+The <a href="http://www.lrmi.net/">Learning Resource Metadata Initiative</a> (LRMI) is a standard way to describe educational materials including their alignment to standards. It's based on the <a href="http://schema.org/">Schema.org</a> metadata standard adopted by Google, Yahoo!, Bing and Yandex.<br />
+<br />
+LRMI metadata can be shared between systems using the <a href="http://www.learningregistry.org/">Learning Registry</a>. The inBloom index consumes LRMI data from the learning registry and offers a search service that can find educational content suited to specific student needs.<br />
+<br />
+<a href="http://imsglobal.org/">IMS Global</a> defines standards for packaging learning content for import into learning management systems. However, I prefer the approach IMS uses for <a href="http://www.imsglobal.org/lti/">Learning Tools Interoperability</a>. Instead of packaging content, this protocol allows content from other sites on the web to be seemlessly integrated into the learning experience. Integration in this way avoids limitations imposed by the packaging format and lets the developers of learning activities collect data about the use and effectiveness of their products.<br />
+<br />
+<b><u>Assessments</u></b><br />
+In my opinion, assessments are presently the weakest part of the Personalized Learning Model but that's changing rapidly. Two multistate assessment consortia, <a href="http://www.smarterbalanced.org/">Smarter Balanced</a> and <a href="http://www.parcconline.org/">PARCC</a> are developing new assessments aligned to the Common Core State Standards. Both are committed to supplying formative and interim assessments in addition to year-end summative exams. <a href="http://www.corespring.org/">CoreSpring</a> is pooling assessments from a more than six different sources to supply a bank of good quality assessments that can be used in class, for quizzes and in interactive learning environments. MOOC developers such as <a href="https://www.coursera.org/">Coursera</a>, <a href="http://www.edx.org/">edX</a> and <a href="https://www.udacity.com/">Udacity</a> are having to invent new ways to offer interactive assessments at extremely large scale.<br />
+<br />
+In the long run, I expect the line between learning activities and assessment activities to blur. After all, much of learning occurs when the student demonstrates understanding. With adequately instrumented activities, the accumulated data about student competencies should reduce the need for big summative exams at the end of the year.<br />
+<br />
+<div style="text-align: center;">
+~ ~ ~</div>
+<br />
+We've come a long way in the last couple of years. Pioneers in this space like <a href="http://www.dreambox.com/">DreamBox</a>, <a href="http://www.knewton.com/">Knewton</a>, <a href="http://read180.scholastic.com/">Read180</a> and <a href="https://grockit.com/">GrockIt</a> had to build a whole infrastructure. But now there's a solid set of building blocks on which developers can build personalized learning applications. I anticipate a lot more innovation at the place where student data and content come together.

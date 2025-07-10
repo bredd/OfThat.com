@@ -1,0 +1,119 @@
+---
+title: "Federated Permissions - Post Facebook"
+date: 2012-05-18
+updated: 2012-05-18
+tags: trust business-concept internet
+---
+The early web was strictly a public place. Everything out there was visible to everyone. Not too long afterward, private services appeared. Between the extremes of private services, like online banking, and public services, like <a href="http://twitter.com/">Twitter</a>, is a spectrum of permissions management.<br />
+<div class="separator" style="clear: both; text-align: center;">
+<a href="/images/2012-05-18-img0.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="204" src="/images/2012-05-18-img0.png" width="640" /></a></div>
+<div>
+Whenever permissions are restricted to some degree a credential is needed -- usually a username/password combination. Even public services like <a href="http://wikipedia.org/">Wikipedia</a> use credentials so that contributors can be identified. The result is that anyone that spends more than a minimum amount of time on the internet has a bunch of credentials to keep track of. This has resulted in a call for <a href="http://en.wikipedia.org/wiki/Federated_identity">federated identity</a> systems that let you log into multiple services using the same credentials. </div>
+<div>
+<br /></div>
+<div>
+The most well-known federated ID systems are <a href="http://openid.net/">OpenID</a> and <a href="http://saml.xml.org/">SAML</a>. Despite OpenID being supported by Google, Yahoo, Flickr, MySpace, AOL and many other popular sites, it remains largely unused by individuals. The trouble is that most people have solved the problem by simply using the same two or three passwords across all of their services. To them, the convenience of this approach outweighs the <a href="http://www.telegraph.co.uk/technology/news/6125081/Security-risk-as-people-use-same-password-on-all-websites.html">security risk</a>.</div>
+<div>
+<br /></div>
+<div>
+In computer security we talk about two components -- authentication and authorization. Authentication is determining who someone is. Authorization determines whether that individual should have access to particular data or services. Federated ID solves the authentication problem but the much more complicated authorization issue is left to the individual websites. Not only does federated ID not solve the authorization problem -- the current solutions can make it more complicated.</div>
+<div>
+<br /></div>
+<div>
+For example, in order to preserve privacy, SAML issues each service a different identifier for the same person. This is intended to prevent sites from correlating user behavior from site-to-site. But it makes it really hard to grant privileges because the person granting rights doesn't know the ID that will be randomly assigned to the individual. Meanwhile, <a href="http://www.allaboutcookies.org/cookies/cookie-profiling.html">there are other ways to correlate user behavior anyway.</a></div>
+<div>
+<br /></div>
+<div>
+Which brings us to <a href="http://facebook.com/">Facebook</a>.</div>
+<div>
+<br /></div>
+<div>
+Facebook is really a privacy manager. Sure it supplies features like a profile, wall, forums, messaging, photo sharing, games and so forth. But better versions of most of these features are available elsewhere on the web. What Facebook lets you do is selectively grant access to your private (or semiprivate) information that is stored in those services. And Facebook's advantage is that they <a href="http://www.internetworldstats.com/stats14.htm">have accounts for a majority of internet users in North America</a>. That lets them remain dominant despite <a href="http://online.wsj.com/article/SB10001424052702304772804575558484075236968.html">being pretty bad about managing privacy</a>.</div>
+<div>
+<br /></div>
+<div>
+What's next? With <a href="http://articles.businessinsider.com/2011-09-22/tech/30188389_1_linkedin-facebook-comscore">competitors envious of their position</a> and <a href="http://www.cbsnews.com/8301-505124_162-43451554/googles-secret-weapon-abf-anything-but-facebook/">users wishing they could jump ship</a> it seems unreasonable that Facebook will remain dominant. I think the next step is Federated Permissions. This would be a system that lets me share private information with select individuals or organizations -- friends, family, business associates, care providers, etc. -- regardless of their identity provider.</div>
+<div>
+<br /></div>
+<div>
+To help bring this about. I'll start with some definitions, two Use Cases and a set of Requirements.</div>
+<div>
+<br /></div>
+<div>
+<b><u>Definitions:</u></b></div>
+<div>
+<ul>
+<li><b>Identity Provider:</b> The service that "logs you in" and tells other services that you are who you claim to. In the use cases below, I suggest that your email provider is also your identity provider. That would be a convenient option though not the only one.</li>
+<li><b>Content Provider: </b>A service that trusts your identity provider and supplies certain content and services to you.</li>
+<li><b>Public ID:</b> An identifier assigned to an individual that others can use when granting permissions. In the use cases below, I assume that your public ID is also your email address -- also a convenient option but not the only one.</li>
+</ul>
+<div>
+These definitions are commonly used by existing federated identity systems.</div>
+</div>
+<div>
+<br /></div>
+<div>
+<b><u>Use Case #1</u></b></div>
+<div>
+<b><u><br /></u></b></div>
+<div>
+Sara Smith is organizing a student exchange trip to Germany. In order to share the group's experiences with people back home she wants to share photos and an online journal. All of the students should be able to contribute material and, because the students are minors, only family and select friends should be able to access the content.</div>
+<div>
+<br /></div>
+<div>
+First, Sara logs into "genericmail.com" which is both her mail provider and her identity provider. She creates two new groups called "germany2012crew@genericmail.com" and  "germany2012family@genericmail.com". She loads these with the email addresses (public IDs) of the people going on the trip (crew) and family and friends remaining home.</div>
+<div>
+<br /></div>
+<div>
+Next, Sara creates a new blog using "semiprivateblog.org." She grants write access to "germany2012crew@genericmail.com" and read access to "germany2012family@genericmail.com". She goes to "sharemyphotos.org", creates a photo album and grants equivalent access.</div>
+<div>
+<br /></div>
+<div>
+Finally, she composes an email describing these services and sends it out to the two groups. Since these groups double as email groups the messages get delivered to all of the right people.</div>
+<div>
+<br /></div>
+<div>
+While on the trip, lots of stories, messages and photos are shared with the people back at home.</div>
+<div>
+<br /></div>
+<div>
+<b><u>Use Case #2</u></b></div>
+<div>
+<b><u><br /></u></b></div>
+<div>
+Max Jones has been attending Notable Community College for two years. He's applying to Potential University where he intends to complete a BS.</div>
+<div>
+<br /></div>
+<div>
+First, Max accesses the application page on Potential University's website. So far, he's unknown to Potential University but he's able to log into the site using his public ID, "maxtowin@genericmail.com". Upon logging in, the Potential University site requests access to Max's personal profile. This causes "genericmail.com" to pop up a window asking Max permission to deliver the info. Max clicks "yes" and re-enters his password for verification. The application form is pre-populated with Max's name, address, birthdate, etc.</div>
+<div>
+<br /></div>
+<div>
+Next, the application form asks about previous education. Max enters "Notable.edu." Potential U. requests access to Max's transcripts from Notable. As with the profile, Notable pops up a form asking for Max to grant permission to share the transcript. Max grants permission and the information is shared.</div>
+<div>
+<br /></div>
+<div>
+Moments later Max is informed that he has met the basic acceptance criteria.</div>
+<div>
+<br /></div>
+<div>
+<b><u>Requirements</u></b></div>
+<div>
+<b><u><br /></u></b></div>
+<div>
+A federated permissions system would be based on a set of standard protocols and a network of trusted services. Here are some basic requirements. OpenID and related initiatives fulfill some but not all of these.<br />
+<ul>
+<li><b>Public Identifiers</b> that are well-known so that permissions can be granted as easily and conveniently as addressing an email message.</li>
+<li><b>Public Group Identifiers</b> that can be used to grant permissions to groups of people with ongoing management of membership. (Notably, the membership of groups doesn't necessarily have to be public.)</li>
+<li><b>Revocable Trust</b> relationships between identity providers and content providers.</li>
+<li><b>Revocable Permissions</b> for individuals and groups to access content and services.</li>
+<li><b>Standard Policies</b> for relationships between identity and service providers.</li>
+<li><b>Audit Trails</b> to monitor compliance with policies and regulations.</li>
+</ul>
+<div>
+<br /></div>
+<div>
+Today, <a href="http://www.computerworld.com/s/article/9227287/Update_Facebook_IPO_stumbles_out_of_the_gate">Facebook's IPO received a lukewarm reception</a>. Could it be that the market is already anticipating a post-facebook option for managing privacy?</div>
+</div>
+<div>
+<b><u><br /></u></b></div>

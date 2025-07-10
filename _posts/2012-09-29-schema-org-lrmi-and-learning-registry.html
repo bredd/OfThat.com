@@ -1,0 +1,72 @@
+---
+title: "Schema.org, LRMI and the Learning Registry"
+date: 2012-09-29
+updated: 2012-09-29
+tags: edtech education
+---
+<a href="/images/2012-09-29-img0.png" imageanchor="1" style="clear: left; float: left; margin-bottom: 1em; margin-right: 1em;">
+  <img border="0" height="320" src="/images/2012-09-29-img0.png" width="142" />
+</a>Try this:<br />
+<br />
+<br />
+     1. Browse to <a href="http://google.com/">google.com</a><br />     2. Search for "<a href="https://www.google.com/search?q=potato+salad">potato salad</a>"<br />     3. Experiment with the recipe search tool that appears on the left.<div>
+<br /><div>
+Most people are aware of <a href="https://www.google.com/#q=potato+salad&amp;tbm=shop">Google Shopping</a> – Google set up a way for merchants to list the details of things they have for sale. More recently, Google published a way to mark up recipes so that the search engine can tell what's the title, what are the ingredients, what's a photo of the recipe and so forth. We call this, "<a href="http://en.wikipedia.org/wiki/Metadata">metadata</a>" or data about the data.</div>
+<div>
+<br /></div>
+<div>
+Get ready for a lot more of this kind of thing. The developers of, <a href="http://www.bing.com/">Bing</a>, <a href="http://google.com/">Google</a>, <a href="http://yahoo.com/">Yahoo!</a> and <a href="http://yandex.com/">Yandex</a> have cooperated on a common metadata vocabulary at <a href="http://schema.org/">Schema.org</a>. It's a perfect example of <a href="http://en.wikipedia.org/wiki/Coopetition">coopetition</a> – the search engines are cooperating how metadata should be embedded in web pages. That way webmasters don't have to code four different kinds of metadata. Meanwhile, the search providers will compete on what they <i>do </i>with that metadata.</div>
+<div>
+<br /></div>
+<div>
+The results of this are already emerging, try <a href="http://www.bing.com/search?q=the+avengers">searching for a movie title</a>, for example, or for a <a href="http://local.search.yahoo.com/search?p=chinese+food&amp;addr=Seattle+WA">type of restaurant</a>. Any of the major search engines will give you a nicely structured result.</div>
+<div>
+<br /></div>
+<div>
+We wanted to do the same for learning resources – videos, exercises, simulations, learning games and so forth. Wouldn't it be great if a teacher or student could search for "fractions" and get a search tool that allows the results to be filtered by age, grade level, subject or learning objective? Conveniently, the Schema.org folks had expressed their interest in new submissions, so long as they represent an industry consortium. So, <a href="http://www.lrmi.net/leadership/advisory-group">a bunch of organizations</a> got together and launched LRMI. You can learn much more about the co-sponsors, advisory groups and the specification itself on <a href="http://lrmi.net/">LRMI website</a>.</div>
+<br />
+<br />
+Schema.org embeds the metadata right in the webpage (using HTML microdata). That makes sense for search engines, but it means that only the publisher of the webpage can post metadata about it. Yes, there's such a thing as third-party microdata but the search engines don't pay attention to it. Plus there are other kinds of data that need to be shared between learning solutions. Conveniently, there's a complementary alternative.<br />
+<br />
+The <a href="http://www.learningregistry.org/">Learning Registry</a> is a peer network of LR servers that exchange metadata similar to the way email providers exchange mail messages. In the LR architecture, metadata consists of assertions. Here's are some example assertions rendered into plain English:<br />
+<br />
+<ul>
+<li>"<a href="http://www.corestandards.org/Math/Content/K/CC/A/1">CCSS.Math.Content.K.CC.A.1</a>" is a "Learning Objective" defined as "Count to 100 by ones and by tens."</li>
+<li>"<a href="http://www.youtube.com/watch?v=rG_uUws1oC0">http://www.youtube.com/watch?v=rG_uUws1oC0</a>" is a "Video" that "Teaches" learning objective "<a href="http://www.corestandards.org/Math/Content/K/CC/A/1">CCSS.Math.Content.K.CC.A.1</a>" and is targeted at "ages 2-4".</li>
+</ul>
+The first of these is one of the common-core standards. <a href="http://www.corestandards.org/common-core-state-standards-official-identifiers-and-xml-representation">That data is now available in XML form on the web</a>. The second of these is an LRMI statement. Of course, both are plain-English renditions of what could be machine-formatted.<br />
+<br />
+LR assertions also include their <i>provenance</i>, that is the name of the organization making the assertion, when the assertion was made and a digital signature. This lets users of the LR have confidence in the origin of statements and filter for reliable sources.<div>
+<br /></div>
+<div>
+You might have noticed that in describing the Learning Registry I used an LRMI example! That's because these are compatible technologies and the groups are coordinating with each other. This diagram helps show the relationship between the efforts:<br /><div class="separator" style="clear: both; text-align: center;">
+<a href="/images/2012-09-29-img1.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="242" src="/images/2012-09-29-img1.png" width="400" /></a></div>
+<div class="separator" style="clear: both; text-align: left;">
+You'll see that "Schema.org" appears twice in the diagram. That's because Schema.org defines both a vocabulary (a set of metadata tags) and a way of sharing that metadata. LRMI is an addition to the Schema.org vocabulary that enhances descriptions of educational content.</div>
+<div class="separator" style="clear: both; text-align: left;">
+<br /></div>
+<div class="separator" style="clear: both; text-align: left;">
+Schema.org and the Learning Registry offer two complementary ways of distributing metadata. They can even be bridged – there are experimental web crawlers that will extract HTML microdata from a page and inject it as assertions into the Learning Registry.</div>
+<div class="separator" style="clear: both; text-align: left;">
+<br /></div>
+<div class="separator" style="clear: both; text-align: left;">
+I could write a whole lot more about both of these efforts but far better to link to existing resources:</div>
+<div class="separator" style="clear: both; text-align: left;">
+</div>
+<ul>
+<li><a href="http://siia.net/index.php?option=com_content&amp;view=article&amp;id=1135:learning-resource-metadata-initiative-lrmi-progress-a-impact-&amp;catid=27:education-overview&amp;Itemid=1182">Recording of last Monday's SIIA webinar on LRMI.</a></li>
+<li><a href="http://lrmi.net/">Official LRMI website.</a></li>
+<li><a href="http://youtu.be/-1QEkA9qbwA">Video explaining the value of LRMI.</a></li>
+<li><a href="http://www.learningregistry.org/">Official Learning Registry website.</a></li>
+<li><a href="http://schema.org/">Official Schema.org website.</a></li>
+<li><a href="http://blog.schema.org/2012/06/semtech-rdfa-microdata-and-more.html">Schema.org blog post regarding pending incorporation of LRMI.</a></li>
+<li><a href="http://slcedu.org/blog/metadata-tagging-organizing-chaos">Shared Learning Collaborative metadata efforts.</a></li>
+</ul>
+<br />
+<div>
+<br /></div>
+<br />
+<span style="background-color: white; color: #3b3b3a; font-family: Helvetica, Arial, sans-serif; font-size: 13px; line-height: 16px;"><br /></span>
+<span style="background-color: white; color: #3b3b3a; font-family: Helvetica, Arial, sans-serif; font-size: 13px; line-height: 16px;"><br /></span></div>
+</div>
+    

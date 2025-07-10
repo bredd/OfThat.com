@@ -1,0 +1,86 @@
+---
+title: "A Post-LMS Framework for Personalized Learning"
+date: 2012-11-19
+updated: 2012-11-19
+tags: edtech education slc
+---
+In the last few weeks I presented at <a href="http://vss.inacol.org/">iNACOL VSS</a> and attended <a href="http://www.educause.edu/">Educause</a>. I’ve also met with the <a href="http://www.slcedu.org/">Shared Learning Collaborative</a> team and the <a href="http://ceds.ed.gov/">CEDS Stakeholders</a> group. Educause included meetings with the <a href="http://nextgenlearning.org/">Next Generation Learning Challenges</a> organizers and grantees. All in all it’s been a concentrated opportunity to meet with vendors, standards developers and visionaries in the personalized, blended and online learning spaces.<br />
+<br />
+There’s a new pattern emerging on how the technical components of a personalized learning system fit together and it’s a departure from the past. This model seems to apply both in K-12 and postsecondary education. <br />
+<br />
+This new framework is being driven by three trends:<br />
+<ul>
+<li>Innovative creators of courseware and learning systems need greater control over the learning environment than can be achieved in a <a href="http://en.wikipedia.org/wiki/Learning_management_system">Learning Management System</a> (LMS).</li>
+<li><a href="http://en.wikipedia.org/wiki/Student_information_system">Student Information Systems</a> (SIS) and Portals are taking over responsibility for student/teacher communications, gradebooks and consolidating analytics into student and teacher dashboards.</li>
+<li>Students and Teachers are seeking a coherent and seamless experience without separate credentials and logins for each of the systems they use.</li>
+</ul>
+<div>
+</div>
+<h2>
+A New Framework</h2>
+<div>
+</div>
+The figure below shows the interaction of three systems. Each system may be hosted by a different provider but they’re integrated in such a way that the student should browse between them seamlessly.<br />
+<div class="separator" style="clear: both; text-align: center;">
+<a href="/images/2012-11-19-img0.png" imageanchor="1"><img border="0" height="300" src="/images/2012-11-19-img0.png" width="400" /></a></div>
+The Student Information System (SIS) is generally integrated into the school’s portal. This is the site a student browses for consolidated access to all school information. It’s provided and managed by the school. The portal links to courses in which the student is enrolled.<br /><br /><div>
+In this new model, courses are an integrated experience delivered by learning systems custom-adapted to the subject matter. At a basic level, a course is a sequence of learning and assessment activities such as exposition (video, audio, text), virtual labs, exercises, quizzes exams and so forth. Key to personalization is that the selection and order of activities is adapted according to individual student needs. <br />
+<br />
+Traditionally, the same learning system that hosts the course also hosts the activities. This is reasonably simple with conventional media types such as text and video. It gets more complicated with interactive media and assessments. The most innovative learning activities may be separately hosted because they are supported by custom services. These could include interactive labs, intelligent tutoring systems, virtual worlds and games. <br />
+<br />
+Conspicuously absent in this new model is the Learning Management System (LMS). For the last decade or so, the framework has been that schools select and deploy an LMS – ideally with single sign-on and data integration with their SIS – but all too often as an independent system. The idea was that courseware publishers and instructional designers would install the course materials into the LMS using content packaging formats like <a href="http://en.wikipedia.org/wiki/Sharable_Content_Object_Reference_Model">SCORM</a> and <a href="http://www.imsglobal.org/cc/">Common Cartridge</a>. But this hasn't happened very much – especially with the most innovative courses. Cutting edge learning systems like <a href="http://www.dreambox.com/">DreamBox</a>, <a href="http://www.aleks.com/">Aleks</a> or <a href="http://read180.scholastic.com/">Read 180</a> can’t be packaged up and installed into an LMS. The environment is too constraining. <br />
+<br />
+While LMSs are capable of much more, most actual LMS use is in support of teacher-student and student-student communications, not for delivery of instruction. And that communication function is being taken over by the SIS and portal. Contemporary SIS systems have expanded beyond enrollment and course-level data to include full gradebook functionality. Meanwhile, portals are including teacher and student dashboards, online forums, chatrooms and other communication features.<br />
+<br />
+So the new model is composed of Portal/SIS, Learning Systems and Activities often supplied by different organizations. And it’s not just three systems that need to be integrated. A single school will likely have many learning systems. A single student is likely to use different learning systems for different subjects. And a single course may integrate activities from a variety of sources.<br />
+<h2>
+Student ID</h2>
+In order for the student and teacher experiences to be coherent there needs to be a clean handoff between these systems. In the diagram I've shown this as Student ID flowing to the right and Student Data flowing both ways. Student ID may include authentication, authorization and/or provisioning.<br />
+<div>
+<ul>
+<li><b>Authentication</b>, often provided by <a href="http://en.wikipedia.org/wiki/Single_sign-on">Single Sign-On</a> (SSO) is the real-time indication of who the student is.</li>
+<li><b>Authorization </b>is a real-time assertion that the student should be granted access to a system or resource.</li>
+<li><b>Provisioning </b>is the transfer of teacher and student enrollment data so that a learning system or activity can grant access and coordinate a cohort of teachers and students. This may on-demand (coordinated with authentication or authorization) or it may be a periodic batch update.</li>
+</ul>
+<div>
+Depending on features of each component, these work together in different ways. For example, an SIS may transfer provisioning data to a learning system. Then, at runtime the SIS uses an SSO protocol to authenticate the student to the learning system. At this point the learning system knows the identity of the student and the provisioning of the classes, therefore it can internally decide whether to authorize access.</div>
+</div>
+<div>
+<br /></div>
+<div>
+On the other hand, the learning system may use an authorization protocol to grant student access to a learning activity without authentication or provisioning. In this case, the activity provider doesn't know the identity of the student, it only knows that a trusted agent (the school) has indicated that the student should be granted access.</div>
+<div>
+<br /></div>
+<div>
+Student ID protocols can transfer three levels of information depending on the needs of the systems:</div>
+<div>
+<ul>
+<li><a href="http://en.wikipedia.org/wiki/Personally_identifiable_information"><b>Personally Identifiable Information</b></a> (PII): This might include the students name, grade, enrollment information and so forth. It's sensitive information governed by <a href="http://www2.ed.gov/policy/gen/guid/fpco/ferpa/index.html">FERPA</a> regulations.</li>
+<li><b>Persistent Identifier</b>: This is just enough information that a learning system or activity can identify repeat visitors. The system doesn't have any personal information about the student but knows this is the same student as in a previous visit.</li>
+<li><b>Authorization Ticket</b>: This is just a trusted indication that a student should be able to access content. The learning system or activity is not assisted in coordinating repeat visits.</li>
+</ul>
+<div>
+<h2>
+Student Data</h2>
+Most of the student data flow is upstream as student activities and performance are reported to the Learning System and the SIS/Portal. Traditionally that data has been simple scores and grades. But systems are beginning to collect richer information like frequency of access, time on task and <a href="http://en.wikipedia.org/wiki/Clickstream">clickstream</a> data. these are used in analytics such as student and teacher dashboards. This same data can also be reported downstream for the use of adaptive learning systems and custom activities.<br />
+<h2>
+Protocols</h2>
+The difficulty is that there isn't much consistency in the protocols used for Student ID or Student Data. To their credit, the builders of SISs, Learning Systems and Tools all have APIs for integration with other systems. But in most cases APIs are custom to the application. And upstream systems aren't necessarily prepared to collect the rich data that downstream systems are prepared to share.<br />
+<br />
+Here's a survey of what is available or under development:<br />
+<br />
+<a href="http://saml.xml.org/">SAML</a> and <a href="http://oauth.net/">OAuth</a> are two commonly-used protocols for authentication and authorization. The SSO subset of SAML has become common due to its use by Google Apps. OAuth is an authorization protocol that can optionally carry personal information or a persistent ID according to needs. <a href="http://shibboleth.net/">Shibboleth</a> is an open source reference implementation of SAML.<br />
+<br />
+<a href="http://www.imsglobal.org/lti">IMS Learning Tools Interoperability</a> (LTI) supports the interaction of Learning Systems and Activities. It incorporates OAuth for the authorization step. LTI v1.0 (also known as Basic LTI or BLTI) coordinates the authorization of the activity (called a Learning Tool) seamlessly embedding it in the Learning System. Later versions of LTI support reporting of simple student performance data. Most mainstream LMSs support LTI 1.0 or better.<br />
+<br />
+<a href="http://www.learnsprout.com/">LearnSprout</a> and <a href="http://getclever.com/">Clever</a> are two companies supporting data integration with SISs. This allows builders of Learning Systems to write to one API (either LearnSprout's or Clever's) and gain integration into a number of prominent SISs. However, they are limited to the data types supported by the SIS.<br />
+<br />
+The <a href="http://slcedu.org/">Shared Learning Collaborative</a> (SLC) is building a web-scale common student data layer that can be used by the SIS, Portal, Analytics, Dashboard, Learning System and Activities. A rich set of data types is pre-supported and applications can store custom data for persistence and sharing. It also supplies a common student identity framework including authentication services. So, in the SLC instead of handing off student data between systems, they all rely on the same underlying service.<br />
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="/images/2012-11-19-img1.png" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="300" src="/images/2012-11-19-img1.png" width="400" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">The SLC Approach to the New Model</td></tr>
+</tbody></table>
+The new model divides the functions once concentrated in the LMS. Today, custom systems integration must be done to achieve a seamless experience. But protocols and services are under development that should simplify that in the future.</div>
+</div>
+</div>
+    

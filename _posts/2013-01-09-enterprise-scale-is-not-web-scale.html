@@ -1,0 +1,91 @@
+---
+title: "Enterprise-Scale is not Web-Scale"
+date: 2013-01-09
+updated: 2022-06-11
+tags: edtech
+---
+In the 90s, the IT world was talking about Enterprise-Scale. It's not that enterprise-scale was anything new. But up until then, the enterprise was the domain of <a href="http://en.wikipedia.org/wiki/Mainframe_computer">mainframe</a> and <a href="http://en.wikipedia.org/wiki/Minicomputer">minicomputers</a>. Upstart <a href="http://en.wikipedia.org/wiki/Microcomputer">microcomputers</a> – those with the whole processor on a chip – had previously not been capable of enterprise-scale operations.<br />
+<br />
+It took a lot to achieve enterprise-scale with microcomputers. The leaders included <a href="http://en.wikipedia.org/wiki/Sun_microsystems">Sun</a>, <a href="http://en.wikipedia.org/wiki/Oracle_Corporation">Oracle</a> and <a href="http://en.wikipedia.org/wiki/Cisco">Cisco</a> with Microsoft, Intel, Compaq and others playing fast-follower. They invented <a href="http://en.wikipedia.org/wiki/RAID">RAID arrays</a>, <a href="http://en.wikipedia.org/wiki/Symmetric_multiprocessing">symmetric multiprocessing</a>, <a href="http://en.wikipedia.org/wiki/Storage_area_network">storage area networks</a>, <a href="http://en.wikipedia.org/wiki/Network_load_balancing">network load balancing</a> and much more in the pursuit of <a href="http://en.wikipedia.org/wiki/Nines_(engineering)">five nines</a> of reliability.<br />
+<br />
+As microprocessor-based computers achieved enterprise-scale, pioneers like Google, Amazon, Yahoo!, SalesForce and others pushed right past enterprise into web-scale. User counts were measured in hundreds of millions, storage capacity was measured in <a href="http://en.wikipedia.org/wiki/Petabyte">petabytes</a> and server arrays numbered in the thousands. Unlike enterprise-scale where key technologies had already been invented by the mainframe world, there wasn't any precedent for web-scale and the pioneers had to invent their own methods. I happened to work at <a href="http://ancestry.com/">Ancestry.com</a> in the late 1990s/early 2000s and got to participate in some of that invention. But it wasn't until later in the decade before the pioneers started to share what they had learned and build products like <a href="http://aws.amazon.com/">Amazon Web Services</a>, <a href="https://developers.google.com/appengine/">Google App Engine</a> and <a href="http://www.windowsazure.com/">Windows Azure</a> to support the web-scale developer.<br />
+<br />
+This is a important issue for education technology. The education industry is a bit behind the curve in moving to web-scale. For example, most learning management systems are built for enterprise-scale. They are intended to be installed on dedicated servers at a college or university's data center and they're architected to handle tens of thousands of students and teachers.<br />
+<br />
+What happens when you move to the K-12 market or to community colleges? These organizations don't have the data centers and skilled staff needed to deploy, maintain and backup enterprise servers like these. In the past, their data systems only had to handle a few hundred or maybe a few thousand administrators. Teachers and students didn't directly access the district's data systems.<br />
+<br />
+But districts are rapidly bringing all of their students and teachers online. And that means two orders of magnitude more users. Many districts have student counts numbering in the hundreds of thousands. Some get into the millions. And since their technology staffs are already overburdened, they seek hosted solutions, not enterprise-scale servers they have to manage themselves. Hosting a single district might not reach web-scale but a cost effective provider would serve hundreds of districts. And web-scale technologies can reduce the cost to something that districts can afford.<br />
+<br />
+Here are some of the principles of web-scale architecture. For purchasers of products and services, these are the things you need to look for. For developers of those services, these are the principles you need to incorporate into your design.<br />
+<b><br /></b>
+<b>Always Available</b><br />
+Web scale services use redundant servers to ensure that the service is always running – even during software upgrades and system maintenance. The term "24/7" was invented to describe services that have no weekly scheduled downtime. (<a href="http://www.evolutionshift.com/blog/2006/03/11/it-is-24752-not-247365/">And please don't write 24/7/365.</a>)<br />
+<b><br /></b>
+<b>Billions of Database Records</b><br />
+Today a district might keep a few dozen data points per student per year. In a district with 50,000 students that amounts to around 150,000 database rows per year. Eventually the database might grow to a few million rows total.<br />
+<br />
+But personalized learning applications can collect thousands of data points per student per year. And an online service might serve a few million students. Thus, a web-scale learning service should be designed to store billions of data elements with provisions for orders of magnitude growth beyond that as <a href="http://en.wikipedia.org/wiki/Clickstream">clickstream data</a> become more important.<br />
+<br />
+<b>Single Sign-On and Identity Management</b><br />
+Today's schools typically run a <a href="http://en.wikipedia.org/wiki/Student_information_system">Student Information System</a>, a <a href="http://en.wikipedia.org/wiki/Learning_management_system">Learning Management System</a> and a few <a href="http://www.ofthat.com/2012/11/a-post-lms-framework-for-personalized.html">custom learning systems</a> for specific subjects. Most of these applications have their own user database mandating separate logins and making requiring a lot of data entry to provision the sytems.<br />
+<br />
+The low-hanging fruit is a <a href="http://en.wikipedia.org/wiki/Single_sign-on">single sign-on</a> system that lets students and teachers use the same login account across all systems. But single sign-on is of limited value without automatic provisioning. So it's more important to have an <a href="http://en.wikipedia.org/wiki/Identity_management">identity management</a> system that automatically shares demographic and enrollment information between the Student Information System and the various learning systems. The long-term need is to integrate the data among all of the systems so that all student performance data is accumulated in a common database.<br />
+<b><br /></b>
+<b>Services-Integrated Security</b><br />
+Consider security in a Student Information System. The student, her teacher and her parents should have access to her school records, but no-one else (except maybe the principal or a counselor). Enterprise-scale security manages things like this through <a href="http://en.wikipedia.org/wiki/Access_control_list">access control lists</a> (ACLs). Record or element has an ACL granting certain levels of access to specific individuals. For example, the teacher has permission to view and change grades while the student and parent only have permission to view them.<br />
+<br />
+The ACL approach becomes fragile at web scale. With millions of students and parents and thousands of changes to class enrollment it becomes difficult to maintain correct ACLs even when the process is automated. Roles and groups offer some relief but inevitably permission errors creep in and they become a technical support nightmare. Even worse, with regulations like <a href="http://www2.ed.gov/policy/gen/guid/fpco/ferpa/index.html">FERPA</a> in place, permission errors can result in significant liability.<br />
+<br />
+Instead, web-scale applications use policy-based permissions. When a student is enrolled in a class, the policy says the teacher should be able to access that student's records. There's no ACL to be updated and permission naturally disappears if the student changes enrollment. The databases of these systems describe the relationships between elements (students, classes, teachers, parents, etc.) and the policies describe how permissions should be granted according to those relationships.<br />
+<br />
+Services-integrated security also means that permissions are enforced at all levels of the system. The UI will control permissions that are offered to the user and the API enforces policy when read or write attempts are made. Thus a rogue or buggy application is still prevented from violating security policy.<br />
+<br />
+<i>Developer Note: Policy-based security can be processor and database intensive. The query to determine whether to permit a particular operation can easily be more expensive than the operation itself. This isn't a reason to reject the approach. Rather, use multiple levels of permissions caching to reduce the database burden.</i><br />
+<br />
+<b>Linear or Sub-Linear Cost Curves</b><br />
+<div class="separator" style="clear: both; text-align: center;">
+<a href="/images/2013-01-09-img0.png" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"><img border="0" height="168" src="/images/2013-01-09-img0.png" width="200" /></a></div>
+If you graph number of users on the horizontal axis vs total cost on the vertical axis enterprise-scale systems have costs that grow exponentially. This is because they achieve scale by using progressively bigger and more complex servers and one 32-processor server costs many times more lot more than 32 single-processor servers.<br />
+<br />
+In contrast, web-scale architectures have a linear or sub-linear cost curve. They achieve this feat by using software, database and hardware architectures that spread the load across many commodity-priced servers. As demand increases you simply add servers so variable costs are linear and fixed costs get diluted over a large number of users.<br />
+<br />
+Developing scale-out software like this is complicated and expensive. Because of this, enterprise-scale architectures can cost less in enterprise-scale deployments. But when user counts get into the hundreds of thousands or millions, web-scale becomes more cost effective.<br />
+<br />
+<b>Mashups</b><br />
+Web-scale applications rarely stand alone. In most cases, they are combined with other applications to create a complete solution. This is certainly true of our vision for personalized education. A complete solution includes at least the following:<br />
+<br />
+<ul>
+<li>Student Information System</li>
+<li>Student/Parent Portal</li>
+<li>Teacher Portal</li>
+<li>Adaptive Learning System (probably multiple subject-specific ones)</li>
+<li>Content Library</li>
+<li>Assessment Bank</li>
+<li>Analytics (Teacher, Department, Schools)</li>
+<li>Interactive Professional Development</li>
+</ul>
+<div>
+Plus, other innovative applications are likely to emerge. In a realistic system, these components will originate from a variety of sources. For time-constrained teachers and students to use them effectively, they will have to be seamlessly mashedup together.</div>
+<div>
+<br /></div>
+<div>
+<b>Tools and Techniques for Web-Scale</b></div>
+<div>
+At Ancestry.com we had to invent many of the web-scale tools we used. But the toolkit has matured in the last few years. The easiest approach is to build on one of the cloud platforms like <a href="http://www.windowsazure.com/">Windows Azure</a>, <a href="https://developers.google.com/appengine/">Google AppEngine</a> or <a href="http://aws.amazon.com/">Amazon Web Services</a>. The downside is that doing so locks you into that vendor's hosting service.</div>
+<div>
+<br /></div>
+<div>
+Here are some of the other tools and techniques that help in web-scale development:</div>
+<div>
+<ul>
+<li><a href="http://en.wikipedia.org/wiki/Cache_(computing)">Caching (lots of it and at different levels)</a></li>
+<li><a href="http://en.wikipedia.org/wiki/Nosql">NoSQL Databases</a></li>
+<li><a href="http://en.wikipedia.org/wiki/Content_distribution_network">Content Delivery Networks</a></li>
+<li><a href="http://en.wikipedia.org/wiki/Network_load_balancing">Network Load Balancing</a></li>
+<li><a href="http://en.wikipedia.org/wiki/Client-side_scripting">Browser-side Code</a></li>
+<li><a href="http://en.wikipedia.org/wiki/Multitier_architecture">Multi-tier Architecture</a></li>
+</ul>
+</div>
+<div>
+Ultimately, however, you can use all of these tools and still not have a web-scale application. You have to architect for web-scale from the very start.</div>
+    

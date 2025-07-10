@@ -1,0 +1,61 @@
+---
+title: "Learning from Data - An Automotive Example"
+date: 2012-11-30
+updated: 2012-11-30
+tags: data energy
+---
+Monday saw me driving 800 miles home from a family Thanksgiving celebration. Due to my wife's change in plans, my only companion for the drive was our small dog (<a href="http://www.ksl.com/?nid=148&amp;sid=23113065">who had a narrow escape the day before</a>). I needed something to keep my attention. So I decided to perform an experiment in data collection. I learned a lot even from a small data sample.<br />
+<br />
+The vehicle I was driving was a 2010 Subaru Forester. Some friends have the same vehicle and have been pleased with getting around 27 MPG on the highway. We typically get only 23-24 MPG on the highway and I had been wondering why.<br />
+<br />
+Among the features of this car is an average gas mileage display that's tied to the trip odometer. So, sampling the gas mileage is as simple as setting the cruise control, resetting the trip odometer, driving a set distance and reading out the result. As I was crossing the relatively flat plains of Idaho (speed limit 75) this seemed to be a good opportunity to gather some data.<br />
+<br />
+Over a period of several hours, I took a bunch of samples following the above method and using my GPS to track altitude changes. I abandoned samples where the altitude change was more than a few hundred feet. The result is 27 good samples. <a href="http://x.ofthat.com/data/2012-11-26ForesterData.csv">I've posted the raw data here in case you want to play with them</a>. Most of the samples are for 20 mile segments but some are as long as 40 and some are as short as 5 miles.<br />
+<br />
+As you can imagine, the lower-speed samples got a bit tedious. But I was curious enough that I even took a side trip on a remote road (off the freeway) to get samples below 45 MPH. There's considerable variability in those results as you can see in the plot below. Halfway through the trip I refilled with fuel. I switched from regular (87 octane) to premium (92 octane) to see how that might affect mileage.<br />
+<br />
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="/images/2012-11-30-img0.png" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" src="/images/2012-11-30-img0.png" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">2010 Subaru Forester Fuel Economy vs. Speed</td></tr>
+</tbody></table>
+The results certainly aren't what I expected. EPA city and highway ratings have always led me to expect relatively flat miles per gallon with city being much poorer due to stop-and-go driving. Instead, I got a nearly linear downward slope. Using Excel's curve-fitting feature and found that a polynomial curve worked better than a line. The formula is embedded in the graph above.<br />
+<div class="separator" style="clear: both; text-align: left;">
+<br /></div>
+<div class="separator" style="clear: both; text-align: left;">
+More data points would be required to really validate this curve but it certainly fits within the margin of error of my samples. Therefore we can make some cost estimates using this formula. Notable is that peak economy is between 40 and 45 MPH – much slower than I had expected. From this I was able calculate the cost of each hour saved on this long drive.</div>
+<div class="separator" style="clear: both; text-align: left;">
+<br /></div>
+<div class="separator" style="clear: both; text-align: left;">
+Here's a table of results for a 800 mile drive in a 2010 Subaru Forester with average fuel cost of $3.759 per gallon. Time saved and additional cost are from a baseline speed of 55 MPH. Note that the distance is cancelled out in the Cost Per Hour Saved so those numbers are accurate regardless of the length of the trip.</div>
+<div class="separator" style="clear: both; text-align: left;">
+<br /></div>
+<table border="1" cellpadding="2" style="border-collapse: collapse; text-align: right;">
+<tbody>
+<tr><th>Speed</th><th>MPG</th><th>FuelCost</th><th>Time  </th><th>Hrs<br />
+Saved</th><th>Addl<br />
+Cost</th><th>Cost Per<br />
+Hr Saved</th></tr>
+<tr><td>55</td><td>33.1</td><td>$90.83</td><td>14.55</td><td></td><td></td><td></td></tr>
+<tr><td>60</td><td>32.1</td><td>$93.71</td><td>13:33</td><td>1.21</td><td>$2.89</td><td>$2.38</td></tr>
+<tr><td>65</td><td>30.7</td><td>$97.88</td><td>12.31</td><td>2.24</td><td>$7.05</td><td>$3.15</td></tr>
+<tr><td>70</td><td>29.0</td><td>$103.65</td><td>11.43</td><td>3.12</td><td>$12.82</td><td>$4.11</td></tr>
+<tr><td>75</td><td>27.0</td><td>$111.55</td><td>10.67</td><td>3.88</td><td>$20.72</td><td>$5.34</td></tr>
+<tr><td>80</td><td>24.6</td><td>$122.45</td><td>10.00</td><td>4.55</td><td>$31.62</td><td>$6.96</td></tr>
+<tr><td>84</td><td>22.4</td><td>$134.31</td><td>9.52</td><td>5.02</td><td>$43.48</td><td>$8.66</td></tr>
+</tbody></table>
+<br />
+Here are a few things I've learned from this:<br />
+<br />
+<ul>
+<li>My friend with the other Forester drives slower on the highway than I do.</li>
+<li>I had not known how sensitive vehicle gas mileage is to speed.</li>
+<li>Everything I have read led me to expect no benefit from higher octane fuel once the vehicle's requirements have been met. In the case of the Forester, higher octane actually <i>reduced </i>fuel economy. <a href="http://www.fueleconomy.gov/feg/bymake/Subaru2010.shtml">This observation is confirmed by the official EPA ratings</a>.</li>
+<li>I would love to see tables like the one above before purchasing my next car.</li>
+</ul>
+<div>
+I learned a lot from this tiny data sample and my future driving habits will be changed accordingly. Now imagine what we could learn if there were a large public database of fuel economy data. Car manufacturers could optimize for specific driving patterns. Consumers would be better informed about fuel economies to expect. There are <a href="http://reviews.cnet.com/gps/live-trac-ez/4505-3490_7-35163032-2.html">fleet tracking devices like this one</a> that are already reporting that data but it's locked up in private databases. If anonymous fuel economy data (speed, distance, altitude and MPG) were released there's a lot we could learn about fuel economy under a variety of conditions.</div>
+<div>
+<br /></div>
+<div>
+I can't wrap this post up without relating it to education. A relatively small data sample taught me a lot and will impact my future driving behavior. In the same way, it doesn't take a lot of data fed back to students and teachers before they see opportunities to improve. And when we grow from little data to <a href="http://www.blogger.com/"><span id="goog_422632527"></span>big data<span id="goog_422632528"></span></a>, revolutionary changes are on the horizon.</div>
+    

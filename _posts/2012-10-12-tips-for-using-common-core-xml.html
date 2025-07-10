@@ -1,0 +1,111 @@
+---
+title: "Tips For Using the Common Core XML"
+date: 2012-10-12
+updated: 2014-09-01
+tags: edtech education
+---
+<a href="/images/2012-10-12-img0.jpg" imageanchor="1" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;">
+  <img border="0" src="/images/2012-10-12-img0.jpg" />
+</a>The <a href="http://corestandards.org/">Common Core State Standards (CCSS)</a> have been out for a couple of years now and<a href="http://www.corestandards.org/in-the-states"> adoption efforts are progressing</a>. To facilitate use of the CCSS in <a href="http://www.ofthat.com/2012/09/schemaorg-lrmi-and-learning-registry.html">learning applications and with metadata frameworks like LRMI</a>, they have recently posted canonical identifiers and machine-readable XML for the standards. I wrote about that in a <a href="http://www.ofthat.com/2012/08/common-identifiers-for-common-core.html">recent post</a>.<br />
+<br />
+<div style="border: 2px solid black; padding: 3px;">
+<b>Update: 1 September 2014</b><br />
+The CCSSO has updated the CoreStandards.org website and most of the links in this post no longer work. However, the Common Core XML files still exist and can be found with the <a href="http://www.corestandards.org/developers-and-publishers/">developer information here.</a> Sometime in the near future, I'll re-write this post to describe the new provisions that the CCSSO has made for the techie crowd.</div>
+<br />
+Today I'm going into the nuts and bolts of how a developer can make use of the XML. There are some useful features that aren't obvious at first glance. For background, I recommend that you <a href="http://www.corestandards.org/common-core-state-standards-official-identifiers-and-xml-representation">read the announcement memo that accompanied the release of the XML on the corestandards.org website</a>.<br />
+<br />
+<h3>
+Canonical Identifiers</h3>
+The canonical identifiers for the common core state standards are available in .csv form here: <a href="http://corestandards.org/assets/E0607_ccss_identifiers.csv">http://corestandards.org/assets/E0607_ccss_identifiers.csv</a>. The first column lists the URLs that were formerly on the <a href="http://corestandards.org/">Corestandards.org</a> website. They are included to support conversions for legacy applications.<br />
+<br />
+Notable is there is an exact 1:1 mapping between the three ID types and there are 1844 IDs in the table. So if two applications are using different forms of IDs (e.g. one uses GUIDs and another uses URIs) the translation is a deterministic table lookup. A closer examination will show that there's a simple algorithmic conversion between the "dot notation" identifiers and the corresponding URIs. <a href="http://x.ofthat.com/samplecode/CcssIdTranslator.cs.txt">I've written functions in c# to do the translation and posted them here.</a> It should be easy to port them to Java or any other language.<br />
+<br />
+<h3>
+Hierarchy</h3>
+The standards for Mathematics and ELA/Literacy follow different hierarchies that are suited to the way the standards are written and are intended to be used. The Dot Notation and URL forms of the identifiers can be parsed into the corresponding hierarchies as shown in the following examples.<br />
+<br />
+<h3>
+Math Example</h3>
+<b>Dot Notation:</b> CCSS.Math.Content.HSA-SSE.A.1b<br />
+<b>URL:</b> <a href="http://corestandards.org/Math/Content/HSA/SSE/A/1/b">http://corestandards.org/Math/Content/HSA/SSE/A/1/b</a><br />
+<br />
+<table border="1" cellpadding="2" style="border-collapse: collapse;"><tbody>
+<tr><td>Initiative</td><td>CCSS</td><td>(Common Core State Standards)</td></tr>
+<tr><td>Framework</td><td>Math</td><td></td></tr>
+<tr><td>Set</td><td>Content</td><td>(Options are 'Content' and 'Practice')</td></tr>
+<tr><td>Grade</td><td>HSA</td><td>(High School Algebra)</td></tr>
+<tr><td>Domain</td><td>SSE</td><td>(Seeing Structure in Expressions)</td></tr>
+<tr><td>Cluster</td><td>A</td><td></td></tr>
+<tr><td>Standard</td><td>1</td><td></td></tr>
+<tr><td>Component</td><td>b</td><td></td></tr>
+</tbody></table>
+<br />
+You can reference the math standards at the Component, Standard and Cluster levels. Thus, the following are all valid CCSS URI Identifiers:<br />
+<ul>
+<li><a href="http://corestandards.org/Math/Content/HSA/SSE/A/1/b">http://corestandards.org/Math/Content/HSA/SSE/A/1/b</a></li>
+<li><a href="http://corestandards.org/Math/Content/HSA/SSE/A/1/b">http://corestandards.org/Math/Content/HSA/SSE/A/1</a></li>
+<li><a href="http://corestandards.org/Math/Content/HSA/SSE/A/1/b">http://corestandards.org/Math/Content/HSA/SSE/A</a></li>
+</ul>
+If you add an ".xml" suffix to the URL then you get the computer-readable XML version of each:<br />
+<ul>
+<li><a href="http://corestandards.org/Math/Content/HSA/SSE/A/1/b.xml">http://corestandards.org/Math/Content/HSA/SSE/A/1/b.xml</a></li>
+<li><a href="http://corestandards.org/Math/Content/HSA/SSE/A/1.xml">http://corestandards.org/Math/Content/HSA/SSE/A/1.xml</a></li>
+<li><a href="http://corestandards.org/Math/Content/HSA/SSE/A.xml">http://corestandards.org/Math/Content/HSA/SSE/A.xml</a></li>
+</ul>
+The XML at the cluster and standard levels includes all child items. So the cluster includes all standards in that cluster and all components within that standard.<br />
+<br />
+While the canonical IDs don't include Domain or Grade levels, you can retrieve all standards within a domain or grade by hacking the URL as follows:<br />
+<div>
+<ul>
+<li><a href="http://corestandards.org/Math/Content/HSA/SSE.xml">http://corestandards.org/Math/Content/HSA/SSE.xml</a></li>
+<li><a href="http://corestandards.org/Math/Content/HSA.xml">http://corestandards.org/Math/Content/HSA.xml</a></li>
+</ul>
+<div>
+And, you can retrieve all of the math standards in one XML document with this URL:</div>
+<div>
+<ul>
+<li><a href="http://corestandards.org/Math.xml">http://corestandards.org/Math.xml</a></li>
+</ul>
+<br />
+<ul></ul>
+</div>
+<div>
+<h3>
+ELA/Literacy Example</h3>
+<b>Dot Notation:</b> CCSS.ELA-Literacy.W.9-10.3d<br />
+<b>URL:</b> <a href="http://www.corestandards.org/ELA-Literacy/W/9-10/3/d">http://www.corestandards.org/ELA-Literacy/W/9-10/3/d</a><br />
+<br />
+<table border="1" cellpadding="2" style="border-collapse: collapse;"><tbody>
+<tr><td>Initiative</td><td>CCSS</td><td>(Common Core State Standards)</td></tr>
+<tr><td>Framework</td><td>ELA-Literacy</td><td></td></tr>
+<tr><td>Set</td><td><br /></td><td>(Optional, not used in this example)</td></tr>
+<tr><td>Strand+Domain</td><td>W</td><td>(Writing)</td></tr>
+<tr><td>Grade</td><td>9-10</td><td><br /></td></tr>
+<tr><td>Standard</td><td>3</td><td></td></tr>
+<tr><td>Component</td><td>d</td><td></td></tr>
+</tbody></table>
+<br />
+You can reference the literacy standards at the Component, Standard and Grade levels. Thus, the following are all valid CCSS URI Identifiers:<br />
+<ul>
+<li><a href="http://www.corestandards.org/ELA-Literacy/W/9-10/3/d">http://www.corestandards.org/ELA-Literacy/W/9-10/3/d</a></li>
+<li><a href="http://www.corestandards.org/ELA-Literacy/W/9-10/3">http://www.corestandards.org/ELA-Literacy/W/9-10/3</a></li>
+<li><a href="http://www.corestandards.org/ELA-Literacy/W/9-10">http://www.corestandards.org/ELA-Literacy/W/9-10</a></li>
+</ul>
+If you add an ".xml" suffix to the URL then you get the computer-readable XML version of each:<br />
+<ul>
+<li><a href="http://www.corestandards.org/ELA-Literacy/W/9-10/3/d.xml">http://www.corestandards.org/ELA-Literacy/W/9-10/3/d.xml</a></li>
+<li><a href="http://www.corestandards.org/ELA-Literacy/W/9-10/3.xml">http://www.corestandards.org/ELA-Literacy/W/9-10/3.xml</a></li>
+<li><a href="http://www.corestandards.org/ELA-Literacy/W/9-10.xml">http://www.corestandards.org/ELA-Literacy/W/9-10.xml</a></li>
+</ul>
+<div>
+<div>
+And, you can retrieve all of the ELA/Literacy standards in one XML document with this URL:</div>
+<div>
+<ul>
+<li><a href="http://www.corestandards.org/ELA-Literacy.xml">http://www.corestandards.org/ELA-Literacy.xml</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+    
