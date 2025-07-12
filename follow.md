@@ -1,7 +1,7 @@
 ---
 title: How to Follow This Blog
 ---
-Frankly, I was happier in 2010 when my feed reader presented just the blogs, podcasts, and news feeds that I chose, prioritized and sorted. Today, most of us have given over that responsibility to algorithms. But all is not lost! A [recent article](https://trends.builtwith.com/feeds/RSS/) (as of 2025) indicates that 35% of the top 10,000 websites still offer [RSS]() and/or [Atom]() feeds. Nevertheless, I follow the [POSSE](https://indieweb.org/POSSE) principle and cross-post to social media. Here are ways to follow this blog.
+In 2010 my feed reader presented just the blogs, podcasts, and news feeds that I chose, prioritized and sorted. Today, most of us have given over that responsibility to algorithms. But all is not lost! A [recent article](https://trends.builtwith.com/feeds/RSS/) (as of 2025) indicates that 35% of the top 10,000 websites still offer [RSS](https://en.wikipedia.org/wiki/RSS) and/or [Atom](https://en.wikipedia.org/wiki/Atom_(web_standard)) feeds. For those who rely on social media for their feeds, I follow the [POSSE](https://indieweb.org/POSSE) principle and cross-post to social media. Here are ways to follow this blog.
 
 ## Follow Me on Social Media.
 I cross-post most articles from this blog on my [LinkedIn](https://www.linkedin.com/in/brandtredd/) account. You can follow me there. Depending on how well I can automate the process, I may extend the cross-posting to other platforms in the future. For now, comment or message me on LinkedIn to advocate for another platform.
