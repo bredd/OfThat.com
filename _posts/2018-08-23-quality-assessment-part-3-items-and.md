@@ -1,5 +1,5 @@
 ---
-title: Quality Assessment Part 3: Items and Content Specifications
+title: "Quality Assessment Part 3: Items and Content Specifications"
 date: 2018-08-23 18:00
 labels: education; edtech; assessment
 ---

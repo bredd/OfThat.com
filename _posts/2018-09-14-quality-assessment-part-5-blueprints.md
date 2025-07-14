@@ -1,5 +1,5 @@
 ---
-title: Quality Assessment Part 5: Blueprints and Computerized-Adaptive Testing
+title: "Quality Assessment Part 5: Blueprints and Computerized-Adaptive Testing"
 date: 2018-09-14 07:00
 labels: education; edtech; assessment
 ---

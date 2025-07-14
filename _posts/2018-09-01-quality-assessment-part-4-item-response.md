@@ -1,5 +1,5 @@
 ---
-title: Quality Assessment Part 4: Item Response Theory, Field Testing, and Metadata
+title: "Quality Assessment Part 4: Item Response Theory, Field Testing, and Metadata"
 date: 2018-09-01 18:00
 labels: education; edtech; assessment
 ---

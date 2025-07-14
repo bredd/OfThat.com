@@ -1,5 +1,5 @@
 ---
-title: Quality Assessment Part 7: Securing the Test
+title: "Quality Assessment Part 7: Securing the Test"
 date: 2018-10-16 13:00
 labels: education; edtech; assessment
 description: Each spring, millions of students take their annual achievement tests. Concurrently, test vendors work to ensure the tests are kept secure and valid.

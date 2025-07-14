@@ -1,5 +1,5 @@
 ---
-title: Quality Assessment Part 2: Standards and Content Specifications
+title: "Quality Assessment Part 2: Standards and Content Specifications"
 date: 2018-08-11 10:00
 labels: education; edtech; assessment
 ---

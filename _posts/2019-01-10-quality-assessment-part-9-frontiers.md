@@ -1,5 +1,5 @@
 ---
-title: Quality Assessment Part 9: Frontiers
+title: "Quality Assessment Part 9: Frontiers"
 date: 2019-01-10 15:00
 labels: education; edtech; assessment
 description: Curriculum-Embedded Assessment, Dynamically-Generated Assessment, and Abundant Assessment are three important frontiers in development of assessments that better serve students.
