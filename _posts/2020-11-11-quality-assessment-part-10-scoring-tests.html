@@ -3,25 +3,26 @@ title: "\"Quality Assessment Part 10: Scoring Tests\""
 date: 2020-11-11
 updated: 2022-11-11
 tags: edtech assessment education
+image: /images/2020-11-11-img0-paper-with-pencil.jpg
+description: "Scoring standardized tests is complicated. In fact, it requires numerical methods. But the scores that result are more meaningful than a simple percentage."
 ---
 <p>
   <em>This is the last of a 10-part series on building high-quality assessments.</em>
 </p>
+<img style="float: right; margin-left: 0.5em; width: 12em;" alt="A paper with a pencil and some writing." title="Image Credit: OpenClipart-Vectors at Pixabay" src="{{ page.image }}"/>
 <ul>
-<li><em>Part 1: <a href="https://www.ofthat.com/2018/08/quality-assessment-part-1-quality.html">Quality Factors</a></em></li>
-<li><em>Part 2: <a href="https://www.ofthat.com/2018/08/quality-assessment-part-2-standards-and.html">Standards and Content Specifications</a></em></li>
-<li><em>Part 3: <a href="https://www.ofthat.com/2018/08/quality-assessment-part-3-items-and.html">Items and Item Specifications</a></em></li>
-<li><em>Part 4: <a href="https://www.ofthat.com/2018/09/quality-assessment-part-4-item-response.html">Item Response Theory, Field Testing, and Metadata</a></em></li>
-<li><em>Part 5: <a href="https://www.ofthat.com/2018/09/quality-assessment-part-5-blueprints.html">Blueprints and Computerized-Adaptive Testing</a></em></li>
-<li><em>Part 6: <a href="https://www.ofthat.com/2018/10/quality-assessment-part-6-achievement.html">Achievement Levels and Standard Setting</a></em></li>
-<li><em>Part 7: <a href="https://www.ofthat.com/2018/10/quality-assessment-part-7-securing-test_16.html">Securing the Test</a></em></li>
-<li><em>Part 8: <a href="https://www.ofthat.com/2018/11/quality-assessment-part-8-test-reports.html">Test Reports</a></em></li>
-<li><em>Part 9: <a href="https://www.ofthat.com/2019/01/quality-assessment-part-9-frontiers.html">Frontiers</a></em></li>
+<li><em>Part 1: <a href="/2018/08/quality-assessment-part-1-quality.html">Quality Factors</a></em></li>
+<li><em>Part 2: <a href="/2018/08/quality-assessment-part-2-standards-and.html">Standards and Content Specifications</a></em></li>
+<li><em>Part 3: <a href="/2018/08/quality-assessment-part-3-items-and.html">Items and Item Specifications</a></em></li>
+<li><em>Part 4: <a href="/2018/09/quality-assessment-part-4-item-response.html">Item Response Theory, Field Testing, and Metadata</a></em></li>
+<li><em>Part 5: <a href="/2018/09/quality-assessment-part-5-blueprints.html">Blueprints and Computerized-Adaptive Testing</a></em></li>
+<li><em>Part 6: <a href="/2018/10/quality-assessment-part-6-achievement.html">Achievement Levels and Standard Setting</a></em></li>
+<li><em>Part 7: <a href="/2018/10/quality-assessment-part-7-securing-test_16.html">Securing the Test</a></em></li>
+<li><em>Part 8: <a href="/2018/11/quality-assessment-part-8-test-reports.html">Test Reports</a></em></li>
+<li><em>Part 9: <a href="/2019/01/quality-assessment-part-9-frontiers.html">Frontiers</a></em></li>
 <li><strong>Part 10: Scoring Tests</strong></li>
 </ul>
-<img alt="A paper with a pencil and some writing." height="193" src="/images/2020-11-11-img0-paper-with-pencil.jpg" style="float: right; margin: 1em;" title="Image Credit: OpenClipart-Vectors at Pixabay" width="200" />
-
-  
+ 
 <p>Lillian takes an exam and gets a score of 83%. Roberta takes an exam and achieves 95%. Are these comparable scores? A fraction of what was achieved in each case?</p><p>Suppose Lillian's exam was the final in College Thermodynamics. A score of 83% means that she earned 83% of the maximum possible score on the test. In traditional scoring, teachers assign a certain number of points to each question. A correct answer earns the student all points on that question. Incorrect earns zero points. And a partly correct answer may earn partial points.</p><p>Roberta's exam was in middle school Algebra. Like Lillian, her score is represented as a fraction of what can be achieved <em>on that particular exam.</em> Since these are different exams in different subject areas and different difficulty levels, comparing the scores isn't very meaningful. All you can say is that each student did well in her respective subject.</p><h2>Standardized Scoring for Quality Assessment</h2><p>This post is a long overdue coda to my <a href="https://www.ofthat.com/2018/08/quality-assessment-part-1-quality.html">series on quality assessment</a>. In <a href="https://www.ofthat.com/2018/09/quality-assessment-part-4-item-response.html">part 4</a> of the series, I introduced <a href="https://en.wikipedia.org/wiki/Item_response_theory">item response theory (IRT)</a> and how items can be calibrated on a continuous difficulty scale. In <a href="https://www.ofthat.com/2018/10/quality-assessment-part-6-achievement.html">part 6</a> I described how standardized test scores are mapped to a continuous scale and interpreted accordingly.</p><p>This post is a bridge between the two. How do you compute a test score from a calibrated set of IRT questions and put it on that continuous scale?</p><h2>Calibrated Questions</h2><p>As described in <a href="https://www.ofthat.com/2018/09/quality-assessment-part-4-item-response.html">part 4</a>, a calibrated question has three parameters. Parameter <strong>a</strong> represents discrimination, parameter <strong>b</strong> represents difficulty, and parameter <strong>c</strong> represents the probability of getting the question right by guessing.</p><p>Consider a hypothetical test composed of five questions, lettered V, W, X, Y, and Z. Here are the IRT parameters:</p><table>
 <tbody><tr><th>Item</th><th>V</th><th>W</th><th>X</th><th>Y</th><th>Z</th></tr>
 <tr><th>a</th><td>1.7</td><td>0.9</td><td>1.8</td><td>2.0</td><td>1.2</td></tr>

@@ -3,24 +3,26 @@ title: "Quality Assessment Part 4: Item Response Theory, Field Testing, and Meta
 date: 2018-09-01
 updated: 2022-11-11
 tags: edtech assessment education
+image: /images/2018-09-01-img0-drafting-tools-triangle.jpg
+description: "Some questions are easy, some are hard. How do you measure difficulty and how do you account for it?"
 ---
+
 <p>
   <em>This is part 4 of a 10-part series on building high-quality assessments.</em>
 </p>
+<img style="float: right; margin-left: 0.5em; width: 16em;" alt="Drafting tools - triangle, compass, ruler." src="{{ page.image }}"/>
 <ul>
-<li><em>Part 1: <a href="https://www.ofthat.com/2018/08/quality-assessment-part-1-quality.html">Quality Factors</a></em></li>
-<li><em>Part 2: <a href="https://www.ofthat.com/2018/08/quality-assessment-part-2-standards-and.html">Standards and Content Specifications</a></em></li>
-<li><em>Part 3: <a href="https://www.ofthat.com/2018/08/quality-assessment-part-3-items-and.html">Items and Item Specifications</a></em></li>
+<li><em>Part 1: <a href="/2018/08/quality-assessment-part-1-quality.html">Quality Factors</a></em></li>
+<li><em>Part 2: <a href="/2018/08/quality-assessment-part-2-standards-and.html">Standards and Content Specifications</a></em></li>
+<li><em>Part 3: <a href="/2018/08/quality-assessment-part-3-items-and.html">Items and Item Specifications</a></em></li>
 <li><strong>Part 4: Item Response Theory, Field Testing, and Metadata</strong></li>
-<li><em>Part 5: <a href="https://www.ofthat.com/2018/09/quality-assessment-part-5-blueprints.html">Blueprints and Computerized-Adaptive Testing</a></em></li>
-<li><em>Part 6: <a href="https://www.ofthat.com/2018/10/quality-assessment-part-6-achievement.html">Achievement Levels and Standard Setting</a></em></li>
-<li><em>Part 7: <a href="https://www.ofthat.com/2018/10/quality-assessment-part-7-securing-test_16.html">Securing the Test</a></em></li>
-<li><em>Part 8: <a href="https://www.ofthat.com/2018/11/quality-assessment-part-8-test-reports.html">Test Reports</a></em></li>
-<li><em>Part 9: <a href="https://www.ofthat.com/2019/01/quality-assessment-part-9-frontiers.html">Frontiers</a></em></li>
-<li><em>Part 10: <a href="https://www.ofthat.com/2020/11/quality-assessment-part-10-scoring-tests.html">Scoring Tests</a></em></li>
+<li><em>Part 5: <a href="/2018/09/quality-assessment-part-5-blueprints.html">Blueprints and Computerized-Adaptive Testing</a></em></li>
+<li><em>Part 6: <a href="/2018/10/quality-assessment-part-6-achievement.html">Achievement Levels and Standard Setting</a></em></li>
+<li><em>Part 7: <a href="/2018/10/quality-assessment-part-7-securing-test_16.html">Securing the Test</a></em></li>
+<li><em>Part 8: <a href="/2018/11/quality-assessment-part-8-test-reports.html">Test Reports</a></em></li>
+<li><em>Part 9: <a href="/2019/01/quality-assessment-part-9-frontiers.html">Frontiers</a></em></li>
+<li><em>Part 10: <a href="/2020/11/quality-assessment-part-10-scoring-tests.html">Scoring Tests</a></em></li>
 </ul>
-
-<a href="/images/2018-09-01-img0-drafting-tools-triangle.jpg"><img alt="Drafting tools - triangle, compass, ruler." height="271" src="/images/2018-09-01-img0-drafting-tools-triangle.jpg" style="float: right; margin: 5px;" width="250" /></a>
 
 <p>Consider a math quiz with the following two items:</p>
 <div style="border: 1px solid black; margin: 0px 0px 1em 4em; padding: 1em; width: 15em;">Item A:
@@ -44,7 +46,7 @@ What is the value of x?</p>
 <li><em>c</em> = Guessing. The probability that a student might guess the correct response. For a four-item multiple-choice question, this would be 0.25 because the student has a one-in-four chance of guessing the right answer.</li>
 </ul>
 <p>From these parameters we can create an <em id="ICC">item characteristic curve</em>. The formula is as follows:</p>
-<a href="/images/2018-09-01-img1-formula-p-c.jpg"><img alt="formula: p=c+(1-c)/(1+e^(-a(θ-b))" height="96" src="/images/2018-09-01-img1-formula-p-c.jpg" width="280" /></a>
+<img alt="formula: p=c+(1-c)/(1+e^(-a(θ-b))" src="/images/2018-09-01-img1-formula-p-c.jpg" style="margin: 0 0.25em; width: 18em;" />
 <p>This is much easier to understand in graph form. So I loaded it into the <a href="https://www.desmos.com">Desmos</a> graphing calculator.</p>
 <iframe frameborder="0" height="420px" src="https://www.desmos.com/calculator/sanzwwisog" style="border: 1px solid #ccc;" width="800px"></iframe>
 <p>The vertical (y) axis indicates the probability that a student will answer the item correctly. The horizontal (y) axis is student proficiency (represented by θ in the equation). You can move the sliders to change the <em>a</em>, <em>b</em>, and <em>c</em> parameters and see how different items would be represented in an item characteristic curve.</p>

@@ -2,8 +2,10 @@
 title: Why Assessment?
 date: 2017-07-31 17:00
 labels: education; assessment
+image: /images/2017-07-31-img0-checkmark.jpg
+description: "Why is assessment such an essential component of education?"
 ---
-<img style="float: right;" src="images/checkmark.jpg" alt="Folio Corporation Logo" width=200>Most departments or ministries of education state the purposes of assessment. I'm particularly fond of [New Zealand's statement](http://assessment.tki.org.nz/Assessment-in-the-classroom/Underlying-principles-of-assessment-for-learning/Purposes-of-assessment):
+<img style="float: right; margin-left: 0.5em; width: 12em;" src="{{ page.image }}" alt="A Checkmark">Most departments or ministries of education state the purposes of assessment. I'm particularly fond of [New Zealand's statement](http://assessment.tki.org.nz/Assessment-in-the-classroom/Underlying-principles-of-assessment-for-learning/Purposes-of-assessment):
 
 > The primary purpose of assessment is to improve students’ learning and teachers’ teaching as both respond to the information it provides. Assessment for learning is an ongoing process that arises out of the interaction between teaching and learning.
 

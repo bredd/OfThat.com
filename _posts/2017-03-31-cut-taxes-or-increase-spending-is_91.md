@@ -2,11 +2,12 @@
 title: Cut Taxes or Increase Spending - Is the Debate Obsolete?
 date: 2017-03-31 17:00
 labels: economics; trust
-image: /images/2017-03-31-img0-photo-u-s.jpg
+image: /images/2017-03-31-img0-photo-us.jpg
+description: "Cutting taxes and increasing government spending are two ways to stimulate the economy. But it may be that neither is sufficient to address contemporary problems."
 ---
-<img style="float: right; width: 12em;" src="{{ page.image }}" alt="Photo of the U.S. Capital with full moon overhead." width="200" />
+<img style="float: right; margin-left: 0.5em; width: 12em;" src="{{ page.image }}" alt="Photo of the US Capital with full moon overhead." width="200" />
 
-As the Trump administration turns its attention to a tax reform plan debate swirls about the best way to stimulate the economy. Traditionally, Democrats have advocated for increased government spending while Republicans have fought for reduced taxes. Both methods succeed in stimulating and both have their roots in the theories of prominent economists. But it may be that both strategies, and the theories that support them, are obsolete in a day when production is many times basic needs.
+As the Trump Administration turns its attention to a tax reform plan, debate swirls about the best way to stimulate the economy. Traditionally, Democrats have advocated for increased government spending while Republicans have fought for reduced taxes. Both methods succeed in stimulating and both have their roots in the theories of prominent economists. But it may be that both strategies, and the theories that support them, are obsolete in a day when production is many times basic needs.
 
 Government spending advocates cite the work of [John Maynard Keynes](https://en.wikipedia.org/wiki/John_Maynard_Keynes). Prior to Keynes, neoclassical economists theorized that free markets should naturally balance the economy toward full employment. Keynes observed that economies tended to swing between boom and bust cycles and advocated government intervention through fiscal policy (government taxing and spending) and monetary policy (central bank regulation of the [money supply](https://en.wikipedia.org/wiki/Money_supply)) to moderate the swings. Keynesian theory was influential in addressing the Great Depression and remained dominant following World War II into the 1970s.
 
@@ -22,7 +23,7 @@ Our contemporary challenge is a new one. Since roughly 2001 the economy has requ
 
 ## Production compared to Basic Needs
 
-<img style="float: right; border: 1px solid black; width: 22em; " src="/images/2017-03-31-img1-output-per-hour.jpg" alt="Output per hour of all persons 1947 to 2010" />
+<img style="float: right; margin-left: 0.5em; border: 1px solid black; width: 22em;" src="/images/2017-03-31-img1-output-per-hour.jpg" alt="Output per hour of all persons 1947 to 2010" />
 
 The new economic challenge is due principally to the rapid increase in [workforce productivity](https://en.wikipedia.org/wiki/Workforce_productivity). According to the [U.S. Bureau of Labor Statistics](https://www.bls.gov) individual worker productivity has more than quadrupled since World War II. Overall productivity per person in 2012 was 412% that of 1947.
 
@@ -52,7 +53,7 @@ Only recently have economists begun to study how free trade impacts sectors of t
 > 
 > We would conservatively estimate that more than a million manufacturing jobs in the U.S. were directly eliminated between 2000 and 2007 as a result of China's accelerating trade penetration in the United States. Now that doesn't mean a million jobs total. Maybe some of those workers moved into other sectors. But we've looked at that and as best we can find in that period, you do not see that kind of reallocation. So we estimate that as much as 40 percent of the drop in U.S. manufacturing between 2000 and 2007 is attributable to the trade shock that occurred in that period, which is really following China's ascension to the [WTO](https://en.wikipedia.org/wiki/World_Trade_Organization) in 2001.
 
-<img style="float: right; border: 1px solid black; width: 22em;" src="/images/2017-03-31-img2-manufacturing-output-versus.jpg" alt="Manufacturing Output Versus Employment" />
+<img style="float: right; margin-left: 0.5em; border: 1px solid black; width: 22em;" src="/images/2017-03-31-img2-manufacturing-output-versus.jpg" alt="Manufacturing Output Versus Employment" />
 
 During the campaign, Donald Trump and Bernie Sanders both advocated rethinking free trade. Perhaps we can use tariffs or government incentives to return manufacturing back to the U.S. As it turns out, that's already happening even without incentives. As labor costs increase in Asia the offshoring advantage is diluted. Many manufacturers are, indeed, opening new U.S. plants. The trouble is that returning manufacturing [doesn't result in substantial job or wage growth](http://www.manufacturing.net/blog/2014/04/we-are-post-industrial-economy). These are highly automated plants, employing a fraction of the workers whose jobs were eliminated when manufacturing went overseas. For example, Standard Textile just opened a new plant in Union, SC to make towels for Marriott International. Due to automation, the plant [only created 150 new jobs](https://www.washingtonpost.com/business/capitalbusiness/factory-jobs-trickle-back-to-the-us-giving-hope-to-a-once-booming-mill-town/2016/03/16/5647cd7a-e4a3-11e5-b0fd-073d5930a7b7_story.html). A generation ago the same plant would have employed more than 1000 people. And many of the new jobs are more highly skilled — designing, operating, and maintaining automated machinery.
 
@@ -64,7 +65,7 @@ So far, we have looked at the supply side of labor. The massive increase in prod
 
 From the end of World War II through the rest of the 20th century we succeeded in driving demand to keep up with supply. Advertising grew tremendously as an important demand driver. Television programs established new norms: two cars per family, a large home in the suburbs, annual luxury vacations, and designer clothing labels to name a few. Home appliances like air conditioning and a dishwasher went from luxury to necessity.
 
-Government has participated in driving demand. Housing programs made home ownership much more accessible. So much so that it resulted in the [2007 real estate bubble](https://en.wikipedia.org/wiki/Real_estate_bubble#2007:_many_countries). Likewise, the Federal Reserve has kept interest rates down ensuring that consumer credit remains accessible and people can buy ahead of income.
+Government has participated in driving demand. Housing programs made home ownership much more accessible. So much so that it resulted in the [2007 real estate bubble](https://en.wikipedia.org/wiki/2000s_United_States_housing_bubble). Likewise, the Federal Reserve has kept interest rates down ensuring that consumer credit remains accessible and people can buy ahead of income.
 
 In the 21st Century we seem to have reached the limits of demand stimuli to compensate for ever increasing productivity. Smaller cars like the Mini Cooper or Fiat 500 have become stylish. Even the wealthy are choosing to reduce consumption — buying smaller homes or moving into the city. The result is that it takes increasingly strong stimuli to keep the economy moving. For the recession of 2008 the government spent unprecedented amounts of money [borrowing directly from the Federal Reserve to do so](https://en.wikipedia.org/wiki/Quantitative_easing). Despite this pressure, interest and inflation rates remain at historically low values.
 
