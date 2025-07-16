@@ -6,7 +6,7 @@ image: /images/2016-11-10-img0.jpg
 ---
 I never thought Donald Trump would survive the first primary much less gain the nomination. By the time we reached the general election I gave up making predictions because, where Trump is concerned, I was always wrong. I don't expect this post to ever make it to the Trump transition team. But I could be wrong about that as well. Regardless, I hope it will help some of you in the community.
 
-<img style="float: right; width:400px; height=299px;" src="{{ page.image}}" alt="U.S. 2016 Election Map showing Red and Blue States" />
+<img style="float: right; width:400px; height=299px;" src="{{ page.image }}" alt="U.S. 2016 Election Map showing Red and Blue States" />
 
 The [Trump Policy Page on Education](https://www.donaldjtrump.com/policies/education/) is pretty spare. During the campaigns, Trump spoke very little about education policy. In the primaries he made a few anti-Common Core remarks that seemed requisite of all Republican candidates. But those quotes date back to February. Mike Pence has been a strong advocate for school choice and that's reflected in the policy page. Their goal is to "provide school choice to every one of the 11 million school aged children living in poverty." 
 

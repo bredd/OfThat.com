@@ -1,9 +1,10 @@
 ---
 title: The Challenge of Information Democracy
 date: 2016-12-30 17:00
-labels: education; trust
+tags: education; trust
+image: /images/2016-12-30-img0-folio-corporation-logo.jpg
 ---
-<img style="float: right;" src="images/Folio.jpg" alt="Folio Corporation Logo" width=250>In the 1990s I was a co-founder at Folio Corporation, an electronic publishing software company. Correlating with the growth of the internet we produced tools that let average individuals publish their content and search for the information they needed in vast pools. Such tools are common today but it was cutting edge at the time.
+![Folio Corporation Logo]({{ page.image }}){: style="float: right; width: 16em;"}In the 1990s I was a co-founder at Folio Corporation, an electronic publishing software company. Correlating with the growth of the internet we produced tools that let average individuals publish their content and search for the information they needed in vast pools. Such tools are common today but it was cutting edge at the time.
 
 "Information Democracy" was the term we used to describe the concept. In previous generations, a select few were able to publish their words to a sizable audience. Likewise, only business leaders and rulers of countries could afford the research staff necessary to stay well-informed. We [produced a video featuring James Earl Jones](https://www.youtube.com/watch?v=HLTIv0hPZ2c) and held conferences anticipating the how greater access to media would spread liberty, increase productivity, and support a more moral society.
 
@@ -27,7 +28,7 @@ I prefer the term "Confirmation Bias", defined as ["The tendency to interpret ne
 
 ## Information Democracy
 
-<img style="float: right;" src="images/InfoDemocracy.jpg" alt="2 by 2 matrix. Horizontal dimension is Access to Publish Media with left being Exclusive and right being Open. Vertical dimension is Trust in Media with top being High and bottom being Low. Upper-left quadrant labeled Information Hegemony. Upper-right, Information Democracy. Lower-Left, Propaganda. Lower-Right, Information Anarchy." width=400>
+<img style="float: right; width: 25em;" src="/images/2016-12-30-img1-2-by-2.jpg" alt="2 by 2 matrix. Horizontal dimension is Access to Publish Media with left being Exclusive and right being Open. Vertical dimension is Trust in Media with top being High and bottom being Low. Upper-left quadrant labeled Information Hegemony. Upper-right, Information Democracy. Lower-Left, Propaganda. Lower-Right, Information Anarchy."/>
 
 It's time to resort to that old standby - the 2x2 matrix. In the latter half of the 20th century, prior to the advent of the internet and world-wide web, U.S. society was in a state of high media trust but all publishing flowed through a relatively small set of media outlets. Opinion polls identified Walter Cronkite as ["the most trusted man in America."](https://en.wikipedia.org/wiki/Walter_Cronkite) This state of high trust and exclusive access is the upper-left quadrant, "Information Hegemony."
 
