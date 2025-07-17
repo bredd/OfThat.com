@@ -2,12 +2,14 @@
     <div class='post-date'><time datetime='{{ include.post.date | date: "%Y-%m-%d" }}'>{{ include.post.date | date: "%e %b %Y" }}</time></div>
     <h1 class='page-title'><a href='{{ include.post.url }}'>{{ include.post.title }}</a></h1>
     {{ include.post.content }}
-    <div>Share:
-        <a class='share-button icon_linkedin' href='https://www.linkedin.com/shareArticle?mini=true&url={{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Share on LinkedIn</span></a>
-        <a class='share-button icon_facebook' href='https://www.facebook.com/sharer/sharer.php?u={{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Share on Facebook</span></a>
-        <a class='share-button icon_x' href='https://twitter.com/intent/post?url={{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Share on X (Twitter)</span></a>
-        <a class='share-button icon_email' href='mailto:?subject={{ include.post.title | cgi_escape }}&body=Post%3A%20{{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Share by EMail</span></a>
-        <a class='share-button icon_a2a' href='https://www.addtoany.com/share?linkurl={{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Anywhere Else</span></a>
+    <div class="post-footer">
+        <div>Share:
+            <a class='share-button icon_linkedin' href='https://www.linkedin.com/shareArticle?mini=true&url={{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Share on LinkedIn</span></a>
+            <a class='share-button icon_facebook' href='https://www.facebook.com/sharer/sharer.php?u={{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Share on Facebook</span></a>
+            <a class='share-button icon_x' href='https://twitter.com/intent/post?url={{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Share on X (Twitter)</span></a>
+            <a class='share-button icon_email' href='mailto:?subject={{ include.post.title | cgi_escape }}&body=Post%3A%20{{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Share by EMail</span></a>
+            <a class='share-button icon_a2a' href='https://www.addtoany.com/share?linkurl={{ include.post.url | absolute_url | cgi_escape }}' target='_blank'><span>Anywhere Else</span></a>
+        </div>
+        <div><a href='{{ include.post.url }}'>Permalink</a></div>
     </div>
-    <div><a href='{{ include.post.url }}'>Permalink</a></div>
 </article>
