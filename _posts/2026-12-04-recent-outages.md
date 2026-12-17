@@ -1,9 +1,8 @@
 ---
-title: "Web Scale Authentication"
-date: 2022-06-12
-updated: 2023-01-19
-tags: programming webscale it
-description: "If you are not careful in your web design, a server can spend more time determining whether the user has access than performing the requested task."
+title: "Recent Systems Failures, Microsoft, FAA, Airlines, Banks, and Apple"
+date: 2026-12-04
+tags: cybersecurity outages
+description: "There is a pattern to recent systems outages and it does have to do with cybersecurity."
 ---
 
 ![Microsoft 364 parody of Microsoft 365 logo](/images/Microsoft364.png){: .imgFloatRight}
@@ -72,11 +71,8 @@ Imagine you are a CTO.
 AI has just identified 25 serious vulnerabilities in your software.
 Do you urgently push updates with less caution and testing than usual?
 Or do you wait and hope adversaries do not exploit them before your more cautious process completes?
-I think that's exactly the kind of decision many facing technology managers these days.
+I think that's exactly the kind of decision facing technology executives these days.
 
-Other authors agree:
-*
-*
 
 
 
