@@ -17,8 +17,8 @@ Here is a summary:
 * **November 16:** United Airlines crew members lost access to critical applications causing flights to be delayed 30 to 90 minutes.
 * **November 17:** Many customer-facing Apple services were unavailable including iCloud, Apple Pay, the App Store, Apple Music and more.
 
-In this same timeframe there were many other smaller or shorter outages.
-Workday had an outage.
+In this same timeframe there were many other smaller or shorter events.
+Workday went down for certain customers.
 The US East region of Amazon Web Services had a partial outage.
 Akamai had degraded service in Singapore and Japan.
 The NSA reported a "temporary degradation" during scheduled maintenance of their internal NSANet.
@@ -33,12 +33,13 @@ For example, Workday's problems were caused, in part, by the Microsoft outage.
 
 With so many US problems happening in such a short period of time, it was inevitable that people would speculate about cyberattack by foreign entities.
 Notably, Ukraine successfully attacked the Kerch Strait Bridge in the middle of these other events.
-Those speculating included my students and myself.
+Those speculating about intentional attacks included my students and myself.
 Having studied threats and knowing how frequently new vulnerabilities are found we considered it plausible that cyberattacks to be to blame.
 Yet, in every case, spokespeople stated that there was no evidence that an outage was due to a malicious attack.
+In a hearing on worldwide threats, Jay Clayton, Director of National Intelligence, told the House Homeland Security Committee, "These are separate service outages associated with maintenance and technical changes. They are not a coordinated or state-sponsored attack." [[ref]](https://www.politico.com/news/2026/11/18/worldwide-threats-outages-clayton-mullin-01174062)
 
-As I reviewed each of the five incidents, and the stated causes, I believed their explanations.
-Or, at least, I found their explanations to be more likely than an undisclosed cyberattack.
+As I reviewed each of the five incidents, and the stated causes, I believed the explanations.
+Or, at least, I found their explanations to be more likely than undisclosed cyberattacks.
 At the bottom of this post, I am including summaries of the causes and explanations that I presented to the class.
 There is a pattern to them.
 In each case the organization was deploying updates to software and/or systems.
@@ -61,19 +62,37 @@ Nevertheless, there is a general agreement that [software quality is poor and de
 So, we have been accumulating tech debt for quite a while.
 Presumably, software developers and the companies that employ them expected to pay that debt off over time.
 But then something happened in 2026, AI became good enough to discover software vulnerabilities without access to source code.
-As of this writing, CVEs published in 2026 is [expected to exceed 125,000](https://cve.icu/) -- more than 2 1/2 times the already high count in 2025.
+As of this writing, CVEs published in 2026 is [expected to exceed 125,000](https://cve.icu/) -- more than 2 1/2 times the already high count from 2025.
 It's like AI called the loan.
-The entire tech debt is due now.
+The entire tech debt is due immediately.
 
 ## Difficult Decisions
 
 Imagine you are a CTO.
 AI has just identified 25 serious vulnerabilities in your software.
-Do you urgently push updates with less caution and testing than usual?
-Or do you wait and hope adversaries do not exploit them before your more cautious process completes?
-I think that's exactly the kind of decision facing technology executives these days.
+Do you urgently push updates with less caution and testing than usual, or do you wait and hope adversaries do not exploit them before your more cautious process completes?
+Neither is a safe, comfortable choice.
+I think that's exactly the kind of decision facing numerous technology executives these days.
+I can easy imagine myself choosing the urgent release if the vulnerabilities were serious enough.
+Very likely, many other urgent updates went out successfully.
+These five just happen to be the failures.
 
+Many writers have come to the same conclusions about this cluster of outages:
+Here are a few samples:
 
+* Reuters: AJ Vicens and Nupur Anad: ["Surge in software patches likely behind recent tech outages; bank regulators on alert"](https://www.investing.com/news/stock-market-news/patching-in-the-ai-age-may-underlie-some-of-the-major-tech-outages-experts-say-5036726)
+* Forbes: Craig S. Smith: ["Rush to Fix AI-Discovered Software Flaws Could Cause More Outages, Report Warns"](https://tech.yahoo.com/cybersecurity/articles/ai-finding-flaws-faster-companies-002356442.html)
+* SC Media: Jack Cherkas: [Black October and November's outagees show why businesses must rethink downtime.](https://www.scworld.com/perspective/black-october-and-novembers-outages-show-why-businesses-must-rethink-downtime)
+* Wired Magazine: Lily Hay Newman and Matt Burgess, [The Outages are Just Getting Started](https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/)
+
+## What to Expect
+
+It will be a tumultuous time while tech companies pay off their tech debt.
+They may delay or cancel new features in favor of stability and security.
+That would be an acceptable trade-off in my opinion.
+Coming out of this we can hope for a greater emphasis on software security and reliability.
+
+## --- Appendix: Summary of Outages and Stated Causes ---
 
 
 
