@@ -532,7 +532,12 @@ table.layout th, table.layout td {
 // ===========================================================================
 // Standard Images
 
-.articleimg {
+.imgFloatRight {
+    width: 12em;
+    float: right;
+}
+
+.imgFloatLeft {
     width: 12em;
     float: right;
 }
